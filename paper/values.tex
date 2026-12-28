@@ -1,0 +1,271 @@
+\section{Evaluation of the limiting responses}
+\label{sec:values}
+
+The constants are defined by the exact curves in the text.
+The decimal enclosures in this appendix locate them and
+supply numerical inequalities used in the proof. They can be
+reproduced from the source files accompanying this article.
+
+\subsection{Uniform sphere and inertia ceiling}
+
+On the uniform arc put $x=(3-A)/4=(1-h)/2$,
+$k=3+2\sigma$ and $\mathcal D_x=2x(1-x)\,\mathrm d/\mathrm dx$.
+Then
+\[
+ \mathcal D_x B=n-(k-4x)B-B^2 .
+\]
+Set $\alpha_0=B_0/2$, $\beta_0=(\ell+\sigma)/2$,
+$a=\alpha_0+\beta_0$ and $c_1=1+k/2+2\alpha_0$.
+The bounded positive solution is
+\begin{align*}
+ \phi &= x^{\alpha_0}(1-x)^{\beta_0}
+           {}_2F_1(a,a+3;c_1;x),\\
+ B &= \mathcal D_x\ln\phi .
+\end{align*}
+Substitution gives the stated equation and the central
+limit $B_0$. Evaluate it at $x=1/3$. For the upper dipole
+curve in Eq.~\eqref{eq:upper-ode} use $x=(A-1)/2$,
+$\beta_1=(5-\sqrt{33})/4$ and
+\begin{align*}
+ \phi_{\rm up}&=x(1-x)^{\beta_1}
+     {}_2F_1(1+\beta_1,\beta_1-1;5/2;x),\\
+ b_{\rm up}&=\mathcal D_x\ln\phi_{\rm up}.
+\end{align*}
+Here $\mathcal D_x b_{\rm up}=2+(1-6x)b_{\rm up}-b_{\rm up}^2$.
+The regular solution stays finite, hence the corresponding
+linear solution initially positive has no zero for $0<x<1$.
+At $C=4/9$ the ceiling gives $\bar I<4.360859$ in
+$\mathcal F$. At $A=265/96$ the upper slope is in
+$(0.46135278,0.46135279)$.
+
+For either magnetic quadrupole set $z=2C$ and $y=D\ln H$.
+With $F_4(z)={}_2F_1(1,4;6;z)$ the response is
+\[
+ S_{2,\sigma}=
+ \frac{(y-3)(1-z)-z}
+ {C^5[(y+2)F_4(z)+zF_4'(z)]}.
+\]
+The three hypergeometric evaluations in \texttt{enclose.py}
+use the series for $F$ and $xF'$ up to orders $140$, $520$,
+and $1800$, respectively. For $F={}_2F_1(a,b;c;x)$ at the
+arguments here, the term ratio after retaining term $N$ is
+bounded in magnitude by
+$r=x(1+|a|/N)(1+|b|/N)<1$. All $c$ are positive.
+With last term $t_N$ the tails are bounded by
+$e=|t_N|r/(1-r)$ and $e[N+1+r/(1-r)]$ respectively.
+
+\subsection{Uniform quadrupole and derivative enclosures}
+
+For the dipole write $\mathcal Q$ in Eq.~\eqref{eq:quad-core}
+in the same uniform coordinate $x$. Its equation is
+\[
+ \mathcal D_x\mathcal Q=-(6+2B)\mathcal Q+
+                S_0(x)+S_1(x)B+S_2(x)B^2.
+\]
+The ascending coefficients of $3S_i$ are
+\[
+ \begin{array}{c|rrrrr}
+ i&1&x&x^2&x^3&x^4\\\hline
+ 0&224&-872&1264&-800&192\\
+ 1&72&-216&208&-64&0\\
+ 2&5&-10&4&0&0
+ \end{array}
+\]
+Form degree-64 polynomials $p,r$ for $B,\mathcal Q$.
+Start at the exact values in Eq.~\eqref{eq:qstart},
+then cancel successive coefficients of the residuals,
+first for $p$, then for $r$. At order $j\ge1$ the
+multipliers are $2j+5+2B_0$ and $2j+6+2B_0$.
+In the norm $\|\sum a_jx^j\|=\sum |a_j|3^{-j}$ both
+residuals divided by $x$ are smaller than $E_0=10^{-22}$.
+The same check gives
+$\|p\|<1$, $\|r\|<100$, $\|S_1\|<120$, $\|S_2\|<4$.
+
+For clarity, let $e=B-p$, $d=\mathcal Q-r$. Writing
+the residuals as $R_b,R_q$ gives
+\begin{align*}
+ (\mathcal D_x+5-4x+B+p)e&=-R_b,\\
+ (\mathcal D_x+6+2B)d
+ &=[S_1+(B+p)S_2-2r]e-R_q.
+\end{align*}
+Since $0<B<1$ the first damping coefficient is between
+$2$ and $7$. Integrating from the infinite past gives
+$|e|\le E_0x$, then $|d|\le100E_0x$.
+Substitution back gives
+$|e_x|\le6E_0$, $|d_x|\le847E_0$.
+The residuals start at order 65. The same integration gives
+$e,d=O(x^{65})$ and $e_x,d_x=O(x^{64})$ at the initial
+endpoint, justifying the one-sided limits on the first box.
+The code pads values and $A$ derivatives by
+$10^{-18}$. Matching at $x=1/3$ gives
+\[
+ 1.021242052548009419
+ <q_{\rm B}<
+ 1.021242052548009420 .
+\]
+The logarithm $\ln3=2\operatorname{atanh}(1/2)$ uses
+100 terms and a geometric tail. The same calculation gives
+$\mathcal R_*\in(0.0040168765003264,0.0040168765003265)$.
+
+\subsection{The mass-bearing interval}
+
+In Eqs.~\eqref{eq:free-arc} and~\eqref{eq:trial}, track the
+radius using $L=\ln[r(s)/r(2)]$ and
+$\mathrm d L/\mathrm ds=(A-s)/(sK)$, starting at zero.
+Here $K=K_{\rm tr}$ for the trial. The fractional thickness
+is $1-\exp(-L_*)$. Table~\ref{tab:shell} refers to the limiting
+mass distribution, irrespective of how a sequence extends
+through a dilute atmosphere.
+
+\begin{table}[t]
+\caption{Surface compactness and fractional thickness of the
+mass-bearing region. Entries are truncated to ten places.
+The first three rows minimize their indicated responses in
+$\mathcal F$. The final row is a trial.}
+\label{tab:shell}
+\begin{ruledtabular}
+\begin{tabular}{lcc}
+Profile & $C$ & $1-r(2)/R$\\ \hline
+Inertia & $0.4841073967$ & $0.0200413366$\\
+Static magnetic, $\ell=2$ & $0.4842288576$ & $0.0179063202$\\
+Irrotational, $\ell=2$ & $0.4822106098$ & $0.0487739723$\\
+Spin trial & $0.4833665714$ & $0.0383589621$
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+The code uses integer endpoints in units of $2^{-192}$,
+rounding outwards after each operation. Square roots use
+integer square roots. On a step of size $d_s$ for the
+equation $y'=f(s,y)$ first verify the inclusion
+\[
+ y_0+[0,d_s]\,f(s_0+[0,d_s],J)\subset{\rm int}\,J .
+\]
+The box $J$ enlarges the initial enclosure by $2d_s$ per
+coordinate for the axial calculation. For $(A,b,T,Q_p,L)$
+in the trial, use radii $d_s(2,1,6,12,1)$. Strict inclusion
+excludes an exit. Match powers of the differential equation
+through solution order $n-1$ at the initial point. Enclose
+the order-$n$ Taylor remainder by the same recurrence with the
+entire step and $J$ as input. On the last step bisect the
+zero of $A^2-1-s^2$, keeping a bracket with strict opposite
+signs. Evaluate the polynomial and remainder on that bracket.
+
+The two axial runs use $(d_s,n)=(1/32,20),(1/64,22)$.
+The trial uses $(1/32,18),(1/64,20)$ in \texttt{trial.py}.
+Enclosures from the two runs must overlap. For $0<L_*<1$
+the exponential series through degree 32 has an error at
+most the next term. For the trial and the maximal compactness
+limit use $\ln(1/h^2)=4\operatorname{atanh}[(1-h)/(1+h)]$
+with 180 terms. The argument is below $71/100$ and a bound
+on the remaining sum before multiplication by four is
+three times the next power.
+
+\subsection{Pressure ceiling used for the energy condition}
+\label{sec:dec-check}
+
+Here we give the input from Ref.~\cite{PaperIII},
+Appendix D, and an alternative arithmetic check.
+Let $u=4z$, $P_b=z\psi(u)$, $g_b=(z+P_b)/h^2$, and define
+\begin{align*}
+ D_p&=u(2-u)(\psi-1)\psi'+2\psi(\psi-3+2u),\\
+ J_p&=(8-4u)\psi-u(1+\psi)^2 .
+\end{align*}
+Starting at $\psi(0)=3$, choose the next 80 coefficients
+to make $[u^j]D_p=0$ through degree 80. The multiplier
+is $4j+6$. For $u_b=102758/104279$, \texttt{energy.py}
+checks that all nonconstant coefficients of $\psi$ are
+negative, $\psi(1)>1$ and $J_p(u_b)>10^{-6}$.
+The partial sums of $D_p$ at $u_b$ starting at degree
+81 are positive and those of $J_p'$ are negative.
+Indeed if $s_j=\sum_{i=0}^j a_i$ then
+\[
+ \sum_{j=0}^n a_j x^j =
+ (1-x)\sum_{j=0}^{n-1}s_j x^j+s_n x^n .
+\]
+Use $x=u/u_b$ to obtain $D_p\ge0$, $J_p>0$ throughout
+$[0,u_b]$.
+
+With $P_b'$ now denoting the $z$ derivative, these signs
+give $(P_b-z)P_b'\ge2P_b(1-g_b)$. Indeed $J_p>0$
+implies $g_b<2\psi/(1+\psi)$ for $z>0$, so that
+\[
+ P_b'+g_b\ge\frac{2\psi-(1+\psi)g_b}{\psi-1}>0 .
+\]
+If $P>P_b$ and $E\ge P$, then
+\begin{align*}
+ (D-2)(P-P_b)\le{}&
+ -(E-P)(g+P_b')\\
+ &-(P-P_b)(P_b'+2g_b+2P/h^2)<0 .
+\end{align*}
+At the center,
+\[
+ \lim_{r\to0}\frac{P-P_b}{r^2}
+ =4\pi[p(0)-\varepsilon(0)]\le0 .
+\]
+This uses $m/r^3\to4\pi\varepsilon(0)/3$ and $\psi(0)=3$.
+A positive excess cannot enter from $u>u_b$ either.
+At such a reentry $E\ge P>P_b>z$ would give $Dz>0$
+on the incoming side, contradicting a downward crossing.
+The differential inequality therefore gives $P\le P_b$
+wherever $u\le u_b$.
+
+At a maximum of $A$, $d_g=1+2g-g^2$ obeys
+$h^2=1/d_g$, $u=2g(2-g)/d_g$ and $(z+P)^2=2h^2P$.
+If $g\ge269/230$ then $u\le u_b$. Convexity of
+$(z+w)^2-2h^2 w$ and its positive slope at $w=P$
+would force it to be nonnegative at $w=P_b$,
+contradicting $J_p>0$. Hence $g<269/230$ at the
+maximum. There $A^2=(1+g)^2/d_g$ increases with $g>0$,
+which yields Eq.~\eqref{eq:quad-dec}.
+
+\subsection{Data, code and scope of the checks}
+
+The axial bounds of Theorem~\ref{thm:main}, the sharp ratio
+\eqref{eq:ratio-sharp} and axial mass rigidity in
+Sec.~\ref{sec:rigidity} are analytic. Decimal values are
+computed separately. The electric comparison is from
+Ref.~\cite{PaperIII}. All checks in \texttt{checks/} run via
+\texttt{verify.py} and use no observational data.
+\begin{center}
+ \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lll@{}}
+ Sec. & Proof input & File \\ \hline
+ \ref{sec:free-ratio} & Ratio in $\mathcal F$ & \texttt{ratio.py}\\
+ \ref{sec:quad-sign} & Joint bound & \texttt{quad\_sign.py}\\
+ \ref{sec:quad-outer} & Fixed level & \texttt{sharp\_outer.py}\\
+ \ref{sec:quad-inner} & Inner comparison & \texttt{sharp\_inner.py}\\
+ \ref{sec:quad-f} & Gap in $\mathcal F$ & \texttt{near\_f.py}\\
+ \ref{sec:energy} & Pressure bound & \texttt{energy.py}\\
+ \ref{sec:trial} & Spin trial & \texttt{trial.py}\\
+ \ref{sec:variation} & Variation & \texttt{selection.py}\\
+ \ref{sec:values} & Reference curves & \texttt{enclose.py}
+ \end{tabular*}
+\end{center}
+Sign tests use exact fractions, adjoining $\sqrt{33}$ in
+Sec.~\ref{sec:variation}. The inner comparison, trial and
+reference curves use outward-rounded intervals.
+Sections~\ref{sec:free-ratio} and~\ref{sec:quad-inner}
+also require bounds from \texttt{enclose.py}.
+The spin conclusions of Theorem~\ref{thm:rigidity} rely on
+finite checks. Symbolic scripts check the projected equations,
+matching factors and polynomial identities.
+
+Starting from the stellar and perturbation equations,
+Lean~4 verifies the spin lower bounds, all six strict
+inequalities in the $\mathcal B$ column of
+Table~\ref{tab:result}, and the mass and response limits
+forced by $\bar Q\to q_{\rm B}$. It checks the signs and
+encloses these six endpoints independently, using
+degree-48 polynomials for the uniform reference.
+Sharpness assumes a regular uniform family with
+$C\to4/9$ and the relevant perturbations. Its existence,
+the $\mathcal F$ trial and the variation argument remain
+outside Lean. The guide in \texttt{lean/} lists the precise
+hypotheses and the replay command.
+
+For a separate diagnostic, \texttt{regular.py} integrates
+both Hartle pairs and the original magnetic equations,
+matching at the surface. It samples three regular stars
+on each of five sequences and halves the step at the
+last sample and the filled point in Fig.~\ref{fig:profiles}a.
+These floating-point checks play no role in the proofs.

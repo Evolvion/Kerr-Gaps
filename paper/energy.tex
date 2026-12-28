@@ -1,0 +1,49 @@
+\subsection{Pressure bounded by energy density}
+\label{sec:energy}
+
+The sequences giving the smallest gaps use pressures
+large compared with the local energy density.
+A bound on pressure changes the comparison substantially.
+The ceiling from Ref.~\cite{PaperIII}, Eq.~(60),
+gives the following implication,
+\begin{equation}
+ p\le\varepsilon\quad\Longrightarrow\quad
+ \max A\le\frac{499}{\sqrt{104279}}
+ \quad\Longrightarrow\quad \boxed{\bar Q>1.05}.
+ \label{eq:quad-dec}
+\end{equation}
+Only the second implication is new here.
+The first is checked again in Appendix~\ref{sec:dec-check}.
+
+Indeed the ceiling implies $\beta<463/1000$, $V/A<763/1000$
+and $A<31/20$. In the proof of Eq.~\eqref{eq:quad-bounded}
+the rate at $Y_T=11/2$ is now strictly negative. Thus
+\[
+ 0<\theta<\frac{11}{4H}
+ <\frac{11(1+463/1000)}{4(1-463/1000)}
+ <\frac{15}{2}.
+\]
+In the series of Sec.~\ref{sec:quad}, use $q=763/1000$
+and replace coefficients by $2$ for $j\ge24$.
+This gives $V_{\rm e}<86/25$, $H_{\rm e}<25/8$.
+
+Apply Eq.~\eqref{eq:quad-outer} on this smaller domain
+with $\delta=1/20$. Its algebraic identity holds at every
+level. To check the sign, take $\beta=463s/1000$,
+$\rho=\beta+(1-\beta)u$ and $X=(4-14\beta/5)v$.
+At both endpoints of $[0,15/2]$ in $\theta$ and the four
+corners of the new exterior rectangle, every Bernstein
+coefficient of
+\[
+ (1+\beta)^8(P_0^0+\theta P_1^0)
+\]
+in degrees $(17,3,2)$ exceeds $69$. The calculation uses
+exact fractions in \texttt{energy.py}. Integration from
+the regular center proves Eq.~\eqref{eq:quad-dec}.
+This estimate does not require the mean density to be
+monotone. Its best possible constant is unknown.
+
+For the uniform sphere $p(0)/\varepsilon=(1-h_R)/(3h_R-1)$
+with $h_R=\sqrt{1-2C}$. At $p(0)=\varepsilon$ this gives
+$C=3/8$. For this incompressible example numerical integration
+gives $\bar Q\simeq1.2773$ (Fig.~\ref{fig:profiles}a).

@@ -1,0 +1,279 @@
+\section{From the fluid to the exterior response}\label{sec:response}
+
+\subsection{Geometry and allowed slopes}
+
+Write the background line element as
+\[
+ \mathrm{d}s^2=-\zeta^2\,\mathrm{d}t_{\rm s}^2+h^{-2}\,\mathrm{d}r^2
+       +r^2\,\mathrm{d}\Omega^2 .
+\]
+Set $D=r\,\mathrm{d}/\mathrm{d}r$, $z=m/r$, $h^2=1-2z$,
+$E=4\pi r^2\varepsilon$ and $P=4\pi r^2p$.
+The spherical equilibrium equations give
+\begin{align}
+ Dz&=E-z,\qquad DP=2P-(E+P)g,\nonumber\\
+ D\ln\zeta&=g=(z+P)/h^2,\qquad
+ D\ln h=g-\alpha ,
+ \label{eq:resp-tov}
+\end{align}
+where $\alpha=(E+P)/h^2$. Multiply the spatial metric by
+$\zeta^2$~\cite{Beig,PaperIII}. The areal radius in this metric
+is $\rho=r\zeta$ and the element of proper radial distance is
+$\mathrm{d}\widehat l=\zeta\,\mathrm{d}r/h$. A dot denotes differentiation with respect
+to $\tau=\ln(r\zeta/\rho_0)$ for constant $\rho_0>0$. Put
+\begin{equation}
+ A=h(1+g),\qquad w=\frac{g}{1+g},\qquad t=Aw=hg=A-h .
+ \label{eq:resp-geom}
+\end{equation}
+Thus $A=\mathrm{d}\rho/\mathrm{d}\widehat l$ is the rate
+at which the new spheres grow with radial distance, and
+$t$ is a radial variable. Since $A=h+(z+P)/h$,
+Eq.~\eqref{eq:resp-tov} gives $DA=h(1+2g-g^2)-1/h$.
+Since $D\tau=1+g$, this yields
+\begin{equation}
+ A\dot A=A^2-1-2t^2,\qquad A^2-t^2=1+2P .
+ \label{eq:resp-A}
+\end{equation}
+Consequently $A>1$ away from the center and
+\begin{equation}
+ A-1\le t\le V(A):=\sqrt{A^2-1}.
+ \label{eq:resp-cap}
+\end{equation}
+The first inequality uses $m\ge0$. It implies
+$A\dot A\le(3-A)(A-1)$, hence $A<3$ from the regular center
+where $A\to1$~\cite{KS,PaperIII}. In vacuum $t=V(A)$,
+$h=A-V(A)$ and $M/r=hV(A)$.
+
+For $\mathcal B$ the Buchdahl identity~\cite{Buchdahl,PaperIII}
+gives $(h\zeta'/r)'=(\zeta/h)(m/r^3)'\le0$, with primes
+denoting $r$ derivatives. The quantity $h\zeta'/r$ is continuous
+through density jumps. Since $m(s)/s^3\ge m(r)/r^3$ for $s<r$,
+integration from $\zeta(0)>0$ yields
+\[
+ \zeta(r)>\frac{h(r)\zeta'(r)}r
+      \int_0^r\frac{s\,\mathrm{d}s}{h(s)}
+ \ge \frac{h(r)r\zeta'(r)}{1+h(r)} .
+\]
+Thus $t<1+h$, or $t<(A+1)/2$. The two upper bounds
+$V(A)$ and $(A+1)/2$ agree at $A=5/3$.
+
+\subsection{One equation for two fluid states and rotation}
+
+For $\ell\ge2$ let $H=h_0$ multiply an axial vector harmonic
+in the time--angular metric perturbation in Regge--Wheeler gauge.
+We distinguish strict hydrostatic equilibrium ($\sigma=+1$,
+$\delta u^a=0$) from the irrotational response ($\sigma=-1$,
+$\delta u_a=0$), where $a$ is an angular index. Lowering the
+index varies the metric as well as the velocity. The second
+condition describes the zero-frequency limit of the time-dependent
+axial problem~\cite{LP,Pani}. With $L=\ell(\ell+1)$ the two
+equations of Landry and Poisson~\cite{LP} take the form
+\begin{equation}
+ D^2H=(1+\alpha)DH+
+     \left(\frac{L-4z}{h^2}+2\sigma\alpha\right)H .
+ \label{eq:resp-H}
+\end{equation}
+Their circulation parameter is $(1-\sigma)/2$.
+
+For uniform rotation to first order in the angular velocity
+$\Omega$, set $\varpi=\Omega-\omega$ with frame-dragging angular
+velocity $\omega$. Hartle's equation~\cite{Hartle} is
+\[
+ (r^4 j\varpi')'+4r^3j'\varpi=0,\qquad
+ j=h/\zeta,\qquad D\ln j=-\alpha .
+\]
+Substituting $H=r^2\varpi$ gives Eq.~\eqref{eq:resp-H} with
+$(\ell,\sigma)=(1,+1)$. This dipole measures rotation. The
+tidal multipoles start at $\ell=2$.
+
+Normalize the regular solution by $H\sim r^{\ell+1}$ at the
+center. The axial perturbation has no radial displacement of a
+density interface. In the absence of a surface stress tensor the
+induced metric and extrinsic curvature give continuity of $H$
+and $DH$, also at a surface density drop. Equivalently, the
+first-order system for this pair has locally bounded coefficients
+on each side and no distributional source.
+
+On any interval with $H>0$ put $y=D\ln H$ and define
+\begin{align}
+ W_\sigma&=h(y+2\sigma),\qquad
+ b=W_\sigma-(1+\sigma)A,\nonumber\\
+ n&=L-1+\sigma,\qquad d=2\sigma-1 .
+ \label{eq:resp-b}
+\end{align}
+In particular $b_+=hy-2t$ and $b_-=h(y-2)$.
+The term $\alpha(y+2\sigma)$ in $Dy$ cancels the contribution
+of $-\alpha$ in $D\ln h$. Equations~\eqref{eq:resp-A}
+and~\eqref{eq:resp-H} then give
+\begin{equation}
+ A\dot b=n+(dA-4\sigma t)b-b^2 .
+ \label{eq:resp-flow}
+\end{equation}
+To obtain the central value, put $u=H/r^{\ell+1}$.
+Equation~\eqref{eq:resp-H} gives
+\begin{align*}
+ D^2u+(2\ell+1-\alpha)Du
+ &=\left[(\ell+1+2\sigma)\alpha+
+       \frac{(2L-4)z}{h^2}\right]u\\
+ &=O(r^2).
+\end{align*}
+An integrating factor is
+$r^{2\ell+1}\exp[-\int_0^r\alpha(s)\,\mathrm{d}s/s]$.
+A nonzero integration constant would make $u$ unbounded.
+Hence $Du=O(r^2)$ and $b=\ell+\sigma+O(r^2)$.
+Both $A$ and $b$ are continuous at a density jump.
+Although $\alpha$ has disappeared, the equilibrium still
+constrains the radial history of $t$.
+
+This projection has no pole on the regular branch. Indeed $n>0$
+and $dA-4\sigma t\le A<3$ for either sign. The rate at zero
+is positive and the quadratic term bounds $b$ above. Thus $b$
+stays positive and bounded. On a compact annulus $h>0$ then
+bounds $y$ as well, excluding a first zero of $H$.
+
+\subsection{Exterior normalization and monotonicity}
+
+Put $x=r/M$. In vacuum both fluid states give
+\begin{equation}
+ x(x-2)\frac{\mathrm{d}^2H}{\mathrm{d}x^2}
+       =(L-4/x)H .
+ \label{eq:resp-vac}
+\end{equation}
+For $\ell\ge2$ take the Schwarzschild solution $G$ regular at
+the horizon and the decaying solution $F$, with the
+normalizations of Refs.~\cite{BP,LP} expressed in units of $M$,
+\begin{align}
+ G&=x^{\ell+1}\,{}_2F_1(1-\ell,-\ell-2;-2\ell;2/x),\nonumber\\
+ F&=x^{-\ell}\,{}_2F_1(\ell-1,\ell+2;2\ell+2;2/x).
+ \label{eq:resp-basis}
+\end{align}
+The first series terminates at degree $\ell-1$. We define the
+signed response by $H\propto G-S_{\ell,\sigma}F$. In particular
+$G=x^3(1-2/x)$ at $\ell=2$. This choice assigns zero response
+to the Schwarzschild black hole~\cite{BP}.
+
+In the notation of Landry and Poisson~\cite{LP},
+Eqs.~(5.8) and (5.12), with $C=M/R$,
+\begin{equation}
+ S_{\ell,\sigma}
+ =2^{2\ell+2}\frac{\ell+1}{\ell}K_\ell^{\rm mag}
+ =\frac{4(\ell+1)}{\ell C^{2\ell}}\tilde k_\ell^{\rm mag}.
+ \label{eq:resp-lp}
+\end{equation}
+The exterior master function of Damour and Nagar~\cite{DN}
+is proportional to $(D-2)H$. Its two leading coefficients
+therefore acquire factors $\ell-1$ and $-\ell-2$.
+With their definitions in Eqs.~(61), (65) and (70),
+\begin{equation}
+ S_{\ell,\sigma}
+ =\frac{\ell-1}{\ell+2}\frac{j_\ell}{C^{2\ell+1}}
+ =4(2\ell-1)!!\,\frac{\sigma_\ell^{\rm DN}}{M^{2\ell+1}} .
+ \label{eq:resp-dn}
+\end{equation}
+These are exterior conversions. The interior equation used
+in Ref.~\cite{DN} selects the irrotational state~\cite{Pani}.
+In particular the coefficient here is $12$ times
+$\sigma_2^{\rm DN}/M^5$ at quadrupole order.
+
+For $\ell=1$, the exterior $\varpi=\Omega-2J/r^3$ gives
+$H\propto x^2-2\bar I/x$, where $\bar I=J/(\Omega M^3)$
+in the slow-rotation limit. At the surface, writing
+$\eta=D\ln\varpi$,
+\begin{equation}
+ \bar I=\frac{\eta}{2C^3(\eta+3)}
+       =\frac{b+2A-4h}{2C^3(b+2A-h)} .
+ \label{eq:resp-inertia}
+\end{equation}
+The Kerr horizon radius $r_+=M+\sqrt{M^2-(J/M)^2}$ gives
+$\Omega_{\rm H}=J/(2M^2r_+)=J/(4M^3)+O(J^3/M^7)$.
+Using this angular velocity for the black-hole comparison gives
+$\bar I_{\rm Kerr}=4$. Accordingly we take
+$G=x^2-8/x$ and $F=x^{-1}$ in the dipole equation.
+
+For all cases write $H\propto G-qF$, where
+\begin{equation}
+ q=\begin{cases}
+ 2(\bar I-4),&\ell=1,\\
+ S_{\ell,\sigma},&\ell\ge2 .
+ \end{cases}
+ \label{eq:resp-q}
+\end{equation}
+Write $b_G,b_F$ for the projections of the two basis functions.
+The function $G$ vanishes simply at $x=2$. For the tidal
+polynomial this follows by evaluating Eq.~\eqref{eq:resp-vac}
+at $2$ and comparing the lowest powers of $x-2$.
+In fact $GG'$ vanishes at $2$ and has derivative
+$(G')^2+(L-4/x)G^2/[x(x-2)]>0$ for $x>2$.
+Since $G$ is positive at infinity, $G,G'>0$ throughout. The series for $F$ gives $F>0$ and
+$DF<0$, hence $b_F<0$ in both projections.
+Taking a logarithmic derivative now gives
+\begin{equation}
+ q=\frac{G}{F}\frac{b-b_G}{b-b_F}.
+ \label{eq:resp-read}
+\end{equation}
+The Wronskian $G'F-F'G=2\ell+1$ gives $b_G>b_F$. Thus for $b>0$ the denominator
+is positive and $q$ increases strictly with $b$ at fixed $x$.
+The growing amplitude cannot vanish. Equation~\eqref{eq:resp-read}
+is constant along each vacuum solution, so two objects of equal
+mass can be compared at any common exterior radius.
+In particular $\gamma=\bar I$ for the dipole and
+$\gamma=\sigma S_{\ell,\sigma}$ for tides both increase
+strictly with $\sigma b$.
+
+At large $x$ the growing solution has
+$G/x^{\ell+1}=1-(\ell-1)(\ell+2)/(\ell x)+O(x^{-2})$.
+Consequently any finite response has the exterior expansion
+\begin{equation}
+ b=\ell+\sigma-2(\sigma+1/\ell)V(A)+O(V(A)^2).
+ \label{eq:resp-far}
+\end{equation}
+At a regular center $A-1=P+O(r^4)$ with $p(0)>0$, so that
+$b=\ell+\sigma+O(V^2)$. At the same $A$ near $1$, the
+central value of $\sigma b$ therefore exceeds its value on
+any fixed vacuum curve with finite response.
+
+\subsection{Strict separation from the black-hole solution}
+
+The following sign test applies also to the limiting profiles
+used below. Regard $b_G$ as a function of $A$ on the entire
+Schwarzschild exterior $1<A<\infty$. We claim that
+\begin{equation}
+ b_G>0,\qquad \sigma b_G'(A)<0.
+ \label{eq:resp-bh}
+\end{equation}
+Let $R(A)$ be the positive root of
+$n+(dA-4\sigma V)R-R^2=0$. Since $V'=A/V>1$,
+$\sigma R'(A)<0$. Near the horizon, Eq.~\eqref{eq:resp-vac}
+gives $D\ln(G/h^2)\to L/2$. Thus as $A\to\infty$,
+\begin{align*}
+ \sigma=+1:\quad &b_G\sim L/(4A),\qquad R\sim L/(3A),\\
+ \sigma=-1:\quad &b_G\sim 2A,\qquad\ \ \ R\sim A .
+\end{align*}
+Hence $\sigma(b_G-R)<0$ initially. Going outwards,
+$A\dot A=-V^2$ and $\sigma\dot R>0$. At equality
+$\dot b_G$ would be zero, precluding a first contact.
+Positivity persists by Eq.~\eqref{eq:resp-flow}, and the sign
+of its right-hand side gives Eq.~\eqref{eq:resp-bh}.
+
+At $b=b_G(A)$ the rate $A(\dot b-b_G'\dot A)$ equals
+\[
+ n+(dA-4\sigma t)b_G-b_G^2
+       -(A^2-1-2t^2)b_G' .
+\]
+This expression vanishes at $t=V$. Its derivative in $t$
+multiplied by $\sigma$ is $-4b_G+4\sigma t b_G'<0$.
+Thus $\sigma(b-b_G)>0$ persists for $0\le t\le V$ by
+scalar comparison, with strictness on every finite interval
+by an integrating factor. It holds initially at a regular center
+by Eq.~\eqref{eq:resp-far}. It also holds at the limiting
+inner endpoint $A=3$, $t=2$ when $b$ tends to the positive
+root of $n+(3d-8\sigma)b-b^2=0$. Indeed $2<V(3)$ places
+this root strictly above $R(3)$ in the signed ordering, and
+$\sigma(R(3)-b_G(3))>0$.
+
+It follows from Eq.~\eqref{eq:resp-read} that the dipole gives
+$\bar I>4$ and the tides give $\sigma S_{\ell,\sigma}>0$
+even for the reference profiles starting from this limiting
+endpoint and reaching vacuum at finite $A>1$. The comparisons
+below bound the responses of regular stars by these strictly
+separated reference values.

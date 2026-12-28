@@ -1,0 +1,466 @@
+\section{One comparison for the three responses}
+\label{sec:comparison}
+
+Write $\gamma=\bar I$ for the dipole and
+$\gamma=\sigma S_{\ell,\sigma}$ for $\ell\ge2$.
+The two signs require opposite orderings of the interior slope.
+We use the same ordering for the observable throughout.
+
+\subsection{The cost of departing from a reference curve}
+
+Fix $(\ell,\sigma)$ and put $d=2\sigma-1$. Recall from
+Sec.~\ref{sec:response} that $t=A-h$ and
+$n=\ell(\ell+1)-1+\sigma>0$. Write
+\begin{align}
+ V(A)&=\sqrt{A^2-1},&
+ \Delta(A,t)&=2t^2-A^2+1 .
+ \label{eq:arc-delta}
+\end{align}
+Then Eqs.~\eqref{eq:resp-A} and \eqref{eq:resp-flow} read
+\begin{align}
+ A\dot A&=-\Delta(A,t),\nonumber\\
+ A\dot b&=n+(dA-4\sigma t)b-b^2 .
+ \label{eq:arc-system}
+\end{align}
+We use $1<A<3$ and $0<t\le V(A)$, with the additional
+ceiling $t\le(A+1)/2$ in $\mathcal B$.
+In particular $-9\le dA-4\sigma t\le3$.
+The positive roots of $n-9b-b^2$ and $n+3b-b^2$ bound
+the regular $b$ below and above, respectively.
+These bounds hold also on the vacuum continuation.
+
+For a positive comparison curve $B(A)$ define
+$e=\sigma[b-B(A)]$. The exact gap equation is
+\begin{align}
+ A\dot e &=(dA-4\sigma t-b-B)e+\mathcal C(A,t),\nonumber\\
+ \mathcal C(A,t)
+ &=\sigma\big[n+(dA-4\sigma t)B-B^2
+                      +\Delta(A,t)B'\big].
+ \label{eq:arc-gap}
+\end{align}
+A prime here denotes differentiation in $A$.
+We construct $B$ with $\mathcal C\ge0$ for every allowed
+input, and with equality at the reference input $t=s(A)$.
+The reference has decreasing $A$ through its outer fluid
+and vacuum. The star may have any number of changes in
+the sign of $\dot A$.
+
+Suppose first that $\Delta(A,s)>0$ and $\mathcal C(A,s)=0$.
+We use the functions
+\begin{align}
+ \mathcal H&=\sigma(n/B-B+dA)-2s-\frac{A^2-1}{s},\nonumber\\
+ K&=n/B+B+2A-(2-\sigma)s .
+ \label{eq:arc-hk}
+\end{align}
+In particular $K>0$. For $\sigma=+1$ use $s<A$, and
+for $\sigma=-1$ use $n/B+B\ge2\sqrt n\ge4>A$.
+Subtraction at the contact gives
+\begin{align}
+ \sigma B'&=\frac{B}{s}-\frac{B\mathcal H}{\Delta(A,s)},\nonumber\\
+ \mathcal C(A,t)
+ &=\frac{2B}{s}(t-s)^2
+    +\frac{2B\mathcal H}{\Delta(A,s)}(s^2-t^2).
+ \label{eq:contact-square}
+\end{align}
+Thus $\mathcal H=0$ suffices for an interior optimum.
+At an upper ceiling $s$ it suffices to have $\mathcal H\ge0$.
+In either case the same square controls the full departure.
+
+There is a common sign test on all increasing ceilings.
+Differentiating $\mathcal H$ along the reference gives
+\begin{equation}
+ \mathcal H'=\left(1+\frac n{B^2}\right)
+          \frac{B\mathcal H}{\Delta(A,s)}
+      -\frac Ks-\frac{s'\Delta(A,s)}{s^2}.
+ \label{eq:ceiling-sign}
+\end{equation}
+If $s'\ge0$, the forcing is strictly negative. In the
+direction of decreasing $A$ the integrating factor therefore
+preserves $\mathcal H\ge0$ and gives $\mathcal H>0$ after any positive distance.
+This includes an incoming endpoint where $\Delta\to0$ and
+$\mathcal H\to0$. Integrate first from an interior point and take it
+to the endpoint. The factor multiplying the incoming $\mathcal H$
+is at most one, and any fixed interior subinterval contributes
+a strictly positive term.
+
+\subsection{The common inner state and the uniform sphere}
+
+Both comparisons start at $A=3$, $s=2$ and $B=B_0$,
+where
+\begin{equation}
+ B_0=\frac{\sqrt{(3+2\sigma)^2+4n}-(3+2\sigma)}{2}.
+ \label{eq:arc-inner}
+\end{equation}
+Here $\Delta=\mathcal H=0$. The value $B_0$ is the positive
+stationary solution of the second equation in
+\eqref{eq:arc-system} at this geometry.
+
+In $\mathcal B$ follow $s=(A+1)/2$ from $3$ to $5/3$,
+then $s=V(A)$ down to $1$. On the first part,
+$\Delta=(3-A)(A+1)/2$, and the incoming endpoint
+is at infinite past time. This is the limiting uniform
+sphere with $h=(A-1)/2$. Use the bounded positive solution
+of \eqref{eq:arc-system} on this past interval.
+For existence, start at successively earlier times with
+$B_0$ and take a subsequential limit on compact intervals
+using the two constant bounds above. Translating such a
+solution to the remote past gives only bounded positive
+entire solutions of the limiting autonomous equation.
+Its only such solution is $B_0$. Every smaller value
+crosses zero backwards and every larger one diverges
+backwards. Hence the past limit is $B_0$. The difference
+of two candidates has logarithmic rate tending to
+$-(3+2\sigma+2B_0)/3<0$, which gives uniqueness.
+
+Equation~\eqref{eq:ceiling-sign} applies first on the
+uniform segment and then in vacuum. At the join the two
+values of $s$ agree, and $\Delta>0$ gives the same $B'$
+from both sides. This proves the contact inequality on
+the full interval.
+
+\subsection{The unconstrained density profile}
+
+In $\mathcal F$ impose $\mathcal H=0$ until the reference reaches
+vacuum. Then $\sigma B'=B/s$. The initial point in
+\eqref{eq:arc-inner} has $\dot A=0$, so use $s$ as the
+independent variable with $A(2)=3$, $B(2)=B_0$.
+Implicit differentiation gives
+\begin{equation}
+ \frac{dA}{ds}=-\frac{\Delta(A,s)}{sK},\qquad
+ \frac{dB}{ds}=\frac{\sigma B}{s}\frac{dA}{ds}.
+ \label{eq:free-arc}
+\end{equation}
+Conversely these equations preserve $\mathcal H=0$. If desired
+one can integrate only the first one, since then
+\begin{equation}
+ \frac nB+B=
+ \sqrt{\left(2s+\frac{A^2-1}{s}-(2-\sigma)A\right)^2+4n}.
+ \label{eq:free-root}
+\end{equation}
+
+The initial-value problem is regular. At $s=2$,
+$d\Delta/ds=8$, and thereafter $\Delta$ increases
+while $A$ decreases. Before $s=V(A)$ one has
+$\sqrt{1+s^2}<A\le3$ and $2\le s<\sqrt8$.
+The equation for $\ln B$ bounds $B$ away from zero
+and infinity on this part. The first meeting with $V$
+is therefore unique, transverse and at finite $s=s_*$.
+Denote the corresponding values by $A_*,B_*$ and put
+\[
+ h_*=A_*-s_*,\qquad C_*=(1-h_*^2)/2 .
+\]
+The continuation $s=V(A)$ has $\mathcal H>0$ for $A<A_*$
+by \eqref{eq:ceiling-sign}. Both $B$ and $B'$ agree
+at the join. In the fluid the entire contact cost is
+the first term of \eqref{eq:contact-square}.
+
+The curve also has the required matter signs. Indeed
+$A\dot s=sK$ on the open arc, so $h=A-s$ decreases
+strictly from one to $h_*>0$. Thus $z=(1-h^2)/2$
+increases and $E=z+Dz>0$. Pressure satisfies
+$2P=A^2-s^2-1>0$ until its first zero at $s_*$.
+In units of total mass the areal radii are given by
+\begin{equation}
+ \frac{r(s)}{M}=\frac1{C_*}
+ \exp\left[-\int_s^{s_*}\frac{A(u)-u}{uK(u)}\,du\right].
+ \label{eq:free-radii}
+\end{equation}
+This follows from $\dot{\ln r}=h/A$.
+There is zero enclosed mass inside $r(2)$, where the
+limiting continuation has $h=1$, $P=2$. This continuation
+is singular at the center.
+
+For the dipole the surface equation $\mathcal H=0$ reads
+$2/B_*-B_*=3s_*-A_*$. Since $A_*+s_*=1/h_*$,
+its positive root is $B_*=2h_*$. The exterior formula
+of Sec.~\ref{sec:response} gives the particularly simple
+identity
+\begin{equation}
+ \bar I_*=\frac{4}{(1+2h_*^2)(1-h_*^2)^2}
+          =\frac4{1-3h_*^4+2h_*^6}>4 .
+ \label{eq:inertia-free}
+\end{equation}
+The separation from four follows without a numerical
+evaluation of the surface.
+
+\subsection{Strict comparison and regular approximations}
+\label{sec:arc-sharpness}
+
+For either class let $\gamma_*$ be the response read
+at its reference surface. Write $b^\gamma(A)$ for
+the vacuum solution with response $\gamma$.
+Near $A=1$ the comparison is $B=b^{\gamma_*}$.
+At equal $A$, Eq.~\eqref{eq:resp-far} compares the
+regular center with the far exterior and gives
+\[
+ e=2(1+\sigma/\ell)V+O(V^2)>0
+\]
+near the center. The coefficient is strictly positive
+for every allowed pair $(\ell,\sigma)$.
+
+An integrating factor in \eqref{eq:arc-gap} preserves
+strict positivity on every finite annulus. Density jumps
+contribute no boundary term since $A$ and $b$ are
+continuous. Compare the two exteriors at the same mass
+and at a sufficiently large common radius. They have
+the same $A$, and $\sigma\partial_\gamma b^\gamma>0$
+by Sec.~\ref{sec:response}. Thus $\gamma>\gamma_*$.
+
+To show sharpness we use the regular geometries of
+Ref.~\cite{PaperIII}, with a different input on the
+outer arc in $\mathcal F$. We give the construction
+because positivity of $E$ would not follow from the
+pointwise contact inequality alone.
+
+\paragraph{Uniform spheres.}
+In units with $h^2=1-r^2$, take
+\[
+ t=\frac{1-h^2}{d_0-h},\qquad h_R=d_0/3,\qquad
+ 1<d_0<3 .
+\]
+As $d_0\downarrow1$ the geometry on compact interior
+annuli tends to $t=1+h$, $A=1+2h$. Set $\tau=0$ at the
+surface. The same convergence holds on compact intervals
+in $\tau\le0$, since $\dot{\ln r}=h/A$ stays positive
+there. The uniform bounds in \eqref{eq:arc-system} and
+past uniqueness select the reference $B$ for every
+subsequential limit. In particular the surface response
+converges. This one sequence works for each fixed
+$(\ell,\sigma)$.
+
+\paragraph{A regular core for the free arc.}
+On $0<r\le1$ take, for small $\epsilon>0$,
+\begin{equation}
+ g=\frac{2r^2}{\epsilon+r^2},\qquad
+ z=\frac{\epsilon r^2}{2}
+        \left(\frac{\epsilon+3}{\epsilon+3r^2}\right)^{2/3}.
+ \label{eq:arc-core}
+\end{equation}
+Here $Dz=2z/(1+g)$ and $P=(1-2z)g-z$ satisfies
+hydrostatic balance. The central pressure and density
+are finite and positive for each sufficiently small
+$\epsilon$. The pressure is positive at the edge,
+where $z=\epsilon/2$, and hence throughout the core.
+On any fixed annulus the limit has $A=3$, $t=2$.
+Translate time to the core edge. By the same compactness
+and past uniqueness argument as for the uniform spheres,
+$b$ at the edge tends to $B_0$.
+
+Use a short interval of length $\epsilon$ in $\tau$
+to raise $w=t/A$ linearly from $2/(3+\epsilon)$ to
+$2/3$. Then prescribe the free reference $w=s/A$ as
+a function of its elapsed time, starting at $s=2$.
+Solve \eqref{eq:arc-system} with $t=wA$ for the
+actual $A,b$. Reconstruct $h=A(1-w)$, $2P=h(2A-h)-1$
+and $\dot{\ln r}=1-w$. With $E=z+Dz$ this gives
+\[
+ DP=hDA+tDh=2P-t^2+g(z-E)=2P-g(E+P).
+\]
+On the short interval
+$\dot w\to2/9$, $A\to3$, $\dot A\to0$, so
+$\dot h\to-2/3$ uniformly. On the remaining part
+$w$ increases, $w\ge2/3$, and $A<3$ decreases.
+Thus $h$ decreases and $E>0$ on both parts.
+
+At the start of the prescribed reference input the actual
+$A^2$ is below $9$ and tends to it. Under that input
+$\dot{(A^2)}=2[(1-2w^2)A^2-1]$, so the difference
+from the reference keeps its sign and tends uniformly
+to zero. Hence $A^2(1-w^2)=1$ occurs slightly earlier
+than on the reference, with the stopping time tending
+to the transverse reference crossing. Finite-time
+continuous dependence gives $b_R\to B_*$. Every member
+has only finite density steps, and the pressure
+decreases to zero with no surface stress.
+This proves sharpness in Theorem~\ref{thm:main}.
+
+\subsection{Fixing the surface compactness}
+\label{sec:fixed-compactness}
+
+At $t=V(A)$ let $\Gamma(A,b)=4+q/2$ for the dipole
+and $\Gamma(A,b)=\sigma q$ for a tide, using
+Eq.~\eqref{eq:resp-read}. Write $A(C)=(1-C)/\sqrt{1-2C}$.
+In $\mathcal F$ the sharp infimum at $M/R=C$ is
+\begin{equation}
+ \Gamma\big(A(C),B(A(C))\big),\qquad
+ 0<C<6\sqrt2-8 .
+ \label{eq:arc-fixed}
+\end{equation}
+It equals $\gamma_*$ up to $C_*$ and increases strictly
+above it. In $\mathcal B$ the whole range $0<C<4/9$
+has the constant infimum $\gamma_*$ of that class.
+
+Indeed the surface comparison and the monotone readout
+give the strict lower bound. On the free arc the entire
+range of matched slopes is regular by the exterior
+criterion in Sec.~\ref{sec:response}. Vacuum invariance
+and \eqref{eq:arc-gap} give
+\begin{equation}
+ \frac{d}{dA}\Gamma(A,B(A))
+ =\frac{\sigma\partial_b\Gamma}{V^2}\,
+          \mathcal C(A,V).
+ \label{eq:arc-turn}
+\end{equation}
+The right-hand side is positive on the open free arc.
+The rise starts cubically in $C-C_*$ because
+$\mathcal C(A,V)=2B(V-s)^2/s$, $V-s$ has a simple
+zero, and the other factors are smooth and positive
+there. The limiting value at the compactness ceiling
+is $\Gamma(3,B_0)$.
+
+For completeness, the two endpoint adjustments
+of Ref.~\cite{PaperIII} work for the present response.
+For a target below the reference compactness, start
+with a regular approximant of mass $M_0$, radius $R_0$
+and $M_0/R_0>C$. Cut it at $r=x$ close to $R_0$.
+An atmosphere of constant density $\mu>0$ has the
+desired outer radius if
+\[
+ m(x)+\frac{4\pi\mu}{3}(R^3-x^3)=CR .
+\]
+The root near $m(x)/C$ is continuous for small $\mu$.
+Integrating the pressure inwards from zero gives a
+positive base pressure uniformly $O(\mu)$, since the
+limiting vacuum segment stays away from a horizon.
+At $x=R_0$ this exceeds the original pressure, while
+the inequality reverses at any fixed slightly smaller
+cut as $\mu\downarrow0$. A matching cut exists and
+tends to $R_0$. The added segment tends to vacuum,
+so its change in $\gamma$ tends to zero. For
+$\mathcal B$ choose $\mu$ below the uniform core
+density. Taking successive approximants proves the
+flat part below the turn.
+
+For $A_t=A(C)\in[A_*,3)$, the regular free
+approximants end at smaller $A$ than $A_*$, since
+they reach zero pressure at smaller $w$. They cross
+$A_t+\delta$ and $A_t$ on the descending fluid
+segment for fixed sufficiently small $\delta>0$.
+At a variable cut between these crossings raise
+$w$ linearly towards $\sqrt{9/10}$ in time
+$o(\delta)$, stopping at the first zero of pressure.
+The crossing is transverse since $A$ decreases
+and $w$ increases, and occurs before the ramp ends
+since $A<3$. Again $h$ decreases. Both $\dot A$
+and $\dot b$ stay bounded independently of the ramp
+width. Cutting at the first or the second crossing
+therefore puts the final $A$ above or below $A_t$,
+respectively. Continuity supplies exactly $A_t$.
+Letting $\delta\downarrow0$ with sufficiently accurate
+approximants gives the value in \eqref{eq:arc-fixed}
+also at and beyond the turn.
+
+\subsection{A consequence of a ceiling on the geometry}
+
+Suppose that $A\le A_0$ everywhere, with $1<A_0\le3$.
+Put $H_0=A_0-V(A_0)$ and $c_0=(1-H_0^2)/2$. For the
+dipole, start on the vacuum ceiling at $A_0$ with
+$B(A_0)=2H_0$. This gives $\mathcal H(A_0)=0$.
+Equation~\eqref{eq:ceiling-sign} keeps the sign for all
+smaller $A$. The regular-center comparison and vacuum
+readout therefore imply
+\begin{equation}
+ \bar I>\frac{1}{c_0^2(3-4c_0)} .
+ \label{eq:cap-I}
+\end{equation}
+In particular the dominant energy condition $p\le\varepsilon$
+allows $A_0=499/\sqrt{104279}$ by Ref.~\cite{PaperIII},
+Eq.~(60). It follows that $\bar I>4.20892$.
+We make no optimality claim with this additional condition.
+
+\subsection{The opposite inertia bound at fixed compactness}
+\label{sec:upper-inertia}
+
+There is a sharp upper comparison for the dipole at every
+$0<C<6\sqrt2-8$.
+Take $t=A-1$, so $h=1$. Then $A$ increases from $1$
+to $3$ in infinite total time. Let $b_{\rm up}$ be
+the bounded positive solution on this orbit, equivalently
+\begin{align}
+ b_{\rm up}'(A)
+ &=\frac{2+(4-3A)b_{\rm up}-b_{\rm up}^2}{(A-1)(3-A)},
+ \nonumber\\
+ b_{\rm up}(1)&=2,\qquad
+ b_{\rm up}(3)=\frac{\sqrt{33}-5}{2}.
+ \label{eq:upper-ode}
+\end{align}
+Existence and uniqueness at the past end follow by the
+bounded-solution argument above. For monotonicity put
+$u=b_{\rm up}-2/b_{\rm up}-(4-3A)$. It starts at zero.
+Where $u\le0$, Eq.~\eqref{eq:upper-ode} gives
+$b_{\rm up}'\ge0$, hence $u'\ge3$. Thus $u>0$ for
+$1<A<3$ and $b_{\rm up}'<0$. The limit at $3$ must
+be the indicated stationary value.
+
+For the comparison from above, the contact expression
+$\mathcal C$ of \eqref{eq:arc-gap} at $B=b_{\rm up}$
+has $\mathcal C(A,A-1)=0$ and
+\[
+ \partial_t\mathcal C=-4b_{\rm up}+4t b_{\rm up}'<0 .
+\]
+Every regular star has $t>A-1$ at positive radius
+because the central density is positive.
+The difference $b-b_{\rm up}(A)$ is bounded near
+the center and its linear coefficient in $\tau$
+tends to $-3$. Integrating from the infinite past
+again proves the strict sign, now negative. Thus
+\begin{align}
+ b&<b_{\rm up}(A)<2,\nonumber\\
+ \sup_{\mathcal F,\ M/R=C}\bar I
+   &=\Gamma\big(A(C),b_{\rm up}(A(C))\big).
+ \label{eq:upper-inertia}
+\end{align}
+In particular, at any interior $A$ set $h_{\rm v}=A-V$
+and $c=(1-h_{\rm v}^2)/2$. The simpler estimate from
+$b<2$ is
+\begin{equation}
+ c^2\Gamma(A,b)<c^2\Gamma(A,2)
+  =\frac{1+3h_{\rm v}}{(1+h_{\rm v})(1+2h_{\rm v})}<1 .
+ \label{eq:inertia-simple}
+\end{equation}
+
+The Newtonian ceiling $I/(MR^2)\le2/3$ would be false here.
+For example, a uniform sphere with $p_c/\varepsilon=5$
+has $h_R=3/8$, $C=55/128$. At the surface
+\[
+ (1-h_R^2)(1+b h_R)(3C^2\bar I-2)
+ =1-7h_R^2+(1+2h_R^2)b h_R>0 ,
+\]
+since $1-7h_R^2=1/64$ and $b>0$.
+
+To prove the supremum in \eqref{eq:upper-inertia}, the
+zero-mass interior must be approached at the desired
+pressure. Separate the two parameters of the core in
+\eqref{eq:arc-core}. For fixed $a>0$ take
+\[
+ g=\frac{2r^2}{a+r^2},\qquad
+ z=\frac{\epsilon r^2}{2}
+        \left(\frac{a+3}{a+3r^2}\right)^{2/3},
+ \qquad 0<r\le1 .
+\]
+Again $Dz=2z/(1+g)$, and substitution of
+$P=(1-2z)g-z$ verifies the pressure equation.
+For sufficiently small $\epsilon>0$ the pressure
+and density are positive, with finite central values.
+As $\epsilon\downarrow0$, $h\to1$ and the edge
+$A$ tends to $1+2/(a+1)$. The limiting input
+is $t=A-1$. Compactness on annuli and uniqueness
+at the past endpoint give convergence to $b_{\rm up}$
+at the core edge, also when $a$ tends to any fixed
+positive value.
+
+Raise $w$ linearly from its edge value towards
+$\sqrt{9/10}$ in time $\epsilon$ and stop at zero
+pressure. During this ramp $\dot A,\dot b$ stay
+bounded, while $\dot h$ is strictly negative for
+small $\epsilon$. The pressure crosses zero
+transversely because $w$ increases at rate of order
+$1/\epsilon$. The limiting surface $A=1+2/(a+1)$
+runs strictly from $3$ to $1$ as $a$ increases.
+Bracket the desired $A(C)$ with two fixed values
+of $a$ and use continuity to hit it exactly on every
+sufficiently small approximant. The tuned $a$ tends
+to the unique limiting value and the surface $b$
+tends to $b_{\rm up}(A(C))$. All the mass is
+concentrated in the vanishing outer interval in
+the limit. Each approximant is a regular fluid.

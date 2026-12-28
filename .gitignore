@@ -1,0 +1,26 @@
+.DS_Store
+.venv/
+.lake/
+__pycache__/
+*.py[cod]
+
+# Local Lean builds
+*.olean
+*.olean.*
+*.ilean
+*.ir
+
+# TeX intermediates from manual builds
+/paper/*.aux
+/paper/*.bbl
+/paper/*.blg
+/paper/*.log
+/paper/*.out
+/paper/*.synctex.gz
+/paper/articleNotes.bib
+/paper/article.pdf
+
+# Local work folders
+/tmp/
+/scratch/
+/research/

@@ -1,0 +1,189 @@
+\section{What near equality fixes}
+\label{sec:rigidity}
+
+We prove Theorem~\ref{thm:rigidity} in mass units.
+Write $\rho=r\zeta$ and extend each mass function by
+$m=M$ in the exterior. A dilute atmosphere can change
+$R/M$ by a finite amount. We first recover the scale
+of the limiting profile without using $R$.
+The argument adapts the exterior normalization of
+Ref.~\cite{PaperIII} to the signed slope in
+\eqref{eq:arc-gap}.
+
+\subsection{Fixing the scale from the exterior}
+
+Let $A_0>1$ be strictly below the reference surface
+value of $A$ and sufficiently close to one. For
+$\gamma$ in a short interval
+$[\gamma_*,\gamma_*+\delta]$ the exterior curves
+$b^\gamma$ are positive on $1<A\le A_0$ and satisfy
+\begin{align}
+ 0<\sigma\partial_\gamma b^\gamma&\le c_1 V^{2\ell+1},
+ \nonumber\\
+ \mathcal C^\gamma(A,t)&\ge c_2(V-t)
+            \qquad(0\le t\le V),
+ \label{eq:arc-tail-cost}
+\end{align}
+with $c_1,c_2>0$. The first bound follows from the
+Wronskian and $F/G=O(V^{2\ell+1})$ in the exterior
+basis of Sec.~\ref{sec:response}. For the second,
+substitute \eqref{eq:resp-far} into \eqref{eq:arc-hk}
+at $s=V$. Uniformly for this bounded range of
+responses,
+\[
+ \mathcal H^\gamma/V\longrightarrow 1+2/\ell .
+\]
+The second term of \eqref{eq:contact-square} then
+gives the claimed linear cost.
+
+Consider any sequence with $\gamma_j\to\gamma_*$.
+All sufficiently late members cross $A_0$.
+Otherwise comparison with $b^{\gamma_*+\delta}$ on
+the entire star would give $\gamma_j>\gamma_*+\delta$.
+Put $\tau=0$ at the last crossing, possibly in vacuum.
+For the rest of the trajectory
+\begin{equation}
+ \sigma b^{\gamma_*}(A)<\sigma b
+                 \le\sigma b^{\gamma_j}(A).
+ \label{eq:arc-tail-order}
+\end{equation}
+A strict violation of the second inequality would
+persist by \eqref{eq:arc-gap} into the true exterior,
+where equality holds.
+
+Suppress the index $j$ on the geometric variables.
+The intermediate response $\widehat\gamma(\tau)$ defined
+by $b=b^{\widehat\gamma}(A)$ is continuous and piecewise
+differentiable. On the tail, \eqref{eq:arc-tail-cost}
+implies
+\begin{align}
+ \dot{\widehat\gamma}
+ &=\frac{\mathcal C^{\widehat\gamma}(A,t)}
+         {A\sigma\partial_\gamma b^{\widehat\gamma}}
+ \ \ge\ c_3\,\frac{V^2-t^2}{V^2}
+ \qquad(c_3>0).
+ \label{eq:arc-tail-rate}
+\end{align}
+Indeed $(V-t)/V^{2\ell+1}$ controls the right-hand
+side for bounded $V$ and $\ell\ge1$. The integral of
+$\dot{\widehat\gamma}$ is at most $\gamma_j-\gamma_*$.
+On the other hand
+\begin{equation}
+ \frac{d}{d\tau}\ln\frac{\rho^2 V^2}{M^2}
+       =4\,\frac{V^2-t^2}{V^2}.
+ \label{eq:arc-mass}
+\end{equation}
+The logarithm is zero in vacuum. It thus tends
+uniformly to zero on $\tau\ge0$. At the crossing
+$\rho(0)/M\to1/V(A_0)$ and on the tail
+$V=V(A_0)e^{-\tau}(1+o(1))$ uniformly.
+Also $t-V\to0$ in $L^1$ on compact tail intervals.
+Since $0\le t/A\le V$, the normalization
+$\ln\zeta(0)=-\int_0^\infty(t/A)\,d\tau$ gives the
+limiting lapse at the crossing, hence $r(0)/M$.
+
+\subsection{Following the matter inwards}
+
+By \eqref{eq:arc-tail-order} the gap at $\tau=0$
+tends to zero. On any compact subinterval of
+$1<A<3$ the cost in \eqref{eq:contact-square}
+is bounded below by a positive constant times
+$|t-s(A)|^2$, and the linear coefficient in
+\eqref{eq:arc-gap} is bounded. Integrating on
+$[-L,0]$ while $A$ remains in that subinterval gives
+\begin{equation}
+ \int_{-L}^0 |t-s(A)|^2\,d\tau\le c_L e(0) .
+ \label{eq:arc-interior-cost}
+\end{equation}
+The reference $s(A)$ is locally Lipschitz on $(1,3)$,
+including the vacuum join. On a fixed backward
+interval where the reference stays in this open set,
+surround its range by a slightly larger compact
+subinterval. Up to the first exit, the integrated
+error in the first equation of \eqref{eq:arc-system}
+is $O(\sqrt{Le(0)})$. Gr\"onwall's inequality gives
+uniform convergence of $A$ and thereby excludes an
+exit for sufficiently large $j$. It follows that
+$t$ and $h=A-t$ converge in local $L^1$.
+
+The convergence of $h$ is locally uniform. Indeed
+$\dot h=(z-E)/A\le1/2$. Against a continuous limit a
+fixed positive error persists on a short interval
+to the left, and a negative one to the right,
+contradicting the integral convergence. This also
+applies on the vacuum tail. Now integrate
+$\dot{\ln r}=h/A$ from the normalized crossing.
+Both $r/M$ and $m/M=(r/M)(1-h^2)/2$ converge at
+every fixed time in the open limiting interval.
+The limiting radius is strictly increasing.
+For $\mathcal B$ the limiting mass fraction is
+$\min\{(4r/(9M))^3,1\}$. For $\mathcal F$ it is
+given by \eqref{eq:free-radii} and $h=A-s$ on the
+arc, with zero mass below it and unit mass beyond.
+The mass tends to zero at the inner endpoint even
+when that endpoint occurs at finite time.
+Choose finitely many times whose limiting mass
+fractions span $[0,1]$ to arbitrarily small mesh
+and endpoint errors. Convergence of their radii
+and monotonicity of the masses squeeze the entire
+profiles between these samples, including both
+tails. Thus convergence as functions of $r/M$ is
+uniform.
+
+\subsection{Different responses select different mass profiles}
+\label{sec:arc-incompatibility}
+
+In $\mathcal F$ a limiting mass profile determines
+the free arc. Its inner and outer radii are where
+the enclosed mass starts to increase and first
+reaches $M$. On the open shell $m$ fixes $h$ and
+$E=dm/dr$. The pressure equation with $p=0$ at
+the outer radius gives a unique pressure there
+and throughout the common interval of existence.
+Thus $A$ and $s=A-h$ also agree for identical
+profiles. We can distinguish the curves already
+at the inner end.
+
+At $s=2$ the free arc has $dA/ds=0$ and
+$d^2A/ds^2=-4/K_0$, where
+\begin{equation}
+ K_0=
+ \begin{cases}
+ 4+\sqrt{(2\ell+1)^2+24},&\sigma=+1,\\
+ \sqrt{(2\ell+1)^2-8},&\sigma=-1 .
+ \end{cases}
+ \label{eq:arc-curvature}
+\end{equation}
+This follows by differentiating \eqref{eq:free-arc}.
+Each row increases strictly with order. The second
+row is irrational since its radicand lies strictly
+between $(2\ell)^2$ and $(2\ell+1)^2$ for $\ell\ge2$.
+Equality across rows would make a difference of two
+square roots of integers equal to $4$, forcing both
+roots to be rational.
+
+The electric curves of Ref.~\cite{PaperIII} give
+yet another set of values. In that construction
+$j=2s^2/(A^2-1)$ and the inner data are
+$j=1$, $A=3$, $y=\ell+2$. Its equation for $A(j)$
+gives $dA/dj=0$ there and
+\[
+ \left.\frac{d^2 A}{dj^2}\right|_1
+   =-\frac{8}{3\big[2(\ell+2)/3-1/(6(\ell+2))\big]} .
+\]
+Since $dj/ds=1$ at the join, the corresponding value
+of $K_0$ is $\ell+2-1/[4(\ell+2)]$. These rational
+nonintegers are strictly increasing and cannot occur
+in either row of \eqref{eq:arc-curvature}.
+
+One sequence in $\mathcal F$ therefore cannot approach
+the infima of two different responses or orders.
+Indeed, the mass rigidity proved here and its electric
+counterpart in Ref.~\cite{PaperIII} would give different
+uniform limits of the same sequence of mass profiles.
+
+A minimizing sequence cannot approach the compactness
+ceiling $C_{\rm K}=6\sqrt2-8$ either. Its reference
+first reaches unit mass at $r/M=1/C_*>1/C_{\rm K}$.
+Uniform convergence excludes surfaces tending to the
+smaller radius.

@@ -1,0 +1,288 @@
+\section{The tide at a given moment of inertia}
+\label{sec:ratio-join}
+
+Separate lower bounds on the tide and the inertia leave open
+whether a gain in inertia can offset a larger tide. For
+$\mathcal B$ the same limiting uniform sphere minimizes their
+ratio,
+\begin{equation}
+ \frac{\Lambda_2}{\bar I^2}>
+ \mathcal R_*:=\frac{L_2^{\rm B}}{i_*^2}
+ =0.0040168765\ldots ,
+ \label{eq:ratio-sharp}
+\end{equation}
+where $i_*$ is the limiting uniform-sphere inertia and
+$L_2^{\rm B}=72/[5(308-81\ln 3)]$~\cite{PaperIII}.
+We use only $\mathcal R_*<1/240$, since $i_*>4$ and
+$L_2^{\rm B}<1/15$ (use $\ln3<10/9$).
+
+\subsection{Vacuum values at an interior sphere}
+
+Take $b$ for the rotational dipole and $T$ for the electric
+quadrupole flux of Ref.~\cite{PaperIII}. Both are continuous
+through density steps. In our variables,
+\begin{align}
+ A\dot b&=2+(A-4t)b-b^2,\nonumber\\
+ A\dot T&=4t^2+AT-T^2/t^2,\qquad T>0 .
+ \label{eq:ratio-flow}
+\end{align}
+Define $H=A-V$, $c=HV=(1-H^2)/2$, $y=T/V^2$ and
+\[
+ U(V)=\int_0^V\frac{u^4\,\mathrm{d}u}{\sqrt{1+u^2}} .
+\]
+Here $H$ denotes the vacuum value of $h$ at the same $A$.
+Continue the projected data into vacuum algebraically, defining
+\begin{align}
+ i(A,b)&=\frac{b+2A-4H}{2c^3(b+2A-H)},\nonumber\\
+ \mathcal L(A,T)&=\frac{4A-y}{15[V^5-U(V)(4A-y)]}.
+ \label{eq:ratio-vac}
+\end{align}
+At the surface $i=\bar I$ and $\mathcal L=\Lambda_2$.
+The first formula is Eq.~\eqref{eq:resp-inertia}. For the
+second, the growing and decaying electric solutions of
+Ref.~\cite{PaperIII} are proportional to $V^{-4}$ and
+$5V^{-4}U(V)$ with the same overall normalization. Their
+respective slopes are $4A$ and $4A-V^5/U$. The latter is
+negative since $\mathrm{d}(V^5/A)/\mathrm{d}V>4V^4/A$.
+Thus the denominator in Eq.~\eqref{eq:ratio-vac} stays positive.
+Section~\ref{sec:response} gives $i>4$ at every sphere.
+At a regular center $V\sim\sqrt{2P}$ is of order $r$,
+$T=O(r^4)$ and $b=2+O(r^2)$. Consequently
+$\mathcal L\sim4/(3V^5)$, $i\sim2/(3V^2)$ and
+$\mathcal L/i^2\to\infty$.
+
+\subsection{Coupling the two responses in the interior}
+
+For this comparison only, extend the dipole uniform-core
+curve $B(A)$ down to $A=1$ along $t=a=(A+1)/2$,
+even where $a>V$. This extension is auxiliary. Write $s=A+1$.
+The curve satisfies
+\begin{equation}
+ \tfrac12s(A-3)B'=2-(A+2)B-B^2,\quad B(3)=B_0.
+ \label{eq:ratio-core}
+\end{equation}
+As $A$ decreases the positive stationary root increases.
+The solution stays below it and rises from $B_0$. Indeed,
+the difference of the root and $B$ has positive forcing
+from the moving root and a strictly negative linear rate in
+the past. Integration from the past gives a positive difference.
+The right side of Eq.~\eqref{eq:ratio-core} is at most
+$(3-A)B_0$. Thus $-1/s<-2B_0/s\le B'<0$.
+
+Throughout a regular star in $\mathcal B$,
+\begin{equation}
+ B(A)<b<4/s .
+ \label{eq:ratio-b}
+\end{equation}
+For the first inequality the rate of $b-B$ at equality,
+multiplied by $A$, vanishes at $t=a$ and has derivative
+$-4B+4tB'<0$ in $t$. For the second, the rate of
+$b-4/s$ at equality, again multiplied by $A$, decreases
+in $t$ and is $-2(7A-5)(A-1)/s^2$ at $t=A-1$.
+The lower inequality starts strictly since $B(1)<2$.
+For the upper one the difference tends to zero at the
+center, with linear rate tending to $-3$ in $\tau$.
+Integration from the infinite past gives the strict sign.
+
+Set $Z=b-B$, $N=s^2$ and $\mu=N/8$. We claim
+\begin{equation}
+ \frac NT-1>\mu Z,\qquad
+ N-T>\frac{N^2Z}{8+NZ}>\frac{N^2Z}{24}.
+ \label{eq:ratio-coupling}
+\end{equation}
+It suffices to prove the first inequality since $NZ<4s<16$.
+It holds near the center since $N\to4$, $T\to0$ and $Z<2$.
+At equality denote the rate of $N/T-1-\mu Z$ multiplied by
+$A$ by $C(t)$. At $t=a$ the rate of $N/T-1$ in this scaling
+is $-(N/T-1)(4+N/T)$. Using $\mu'/\mu=2/s$ gives
+\[
+ C(a)=\mu Z[2B+(1-\mu)Z]>0 .
+\]
+For $\mu>1$, use $Z<4/s-B$ and
+$4(s^2-8)/[s(s^2+8)]\le1/3<B_0$.
+With $p_0=t/a\le1$, differentiation at fixed $A,b,T$ yields
+\begin{align*}
+ \tfrac14 C'(t)
+ &=-p_0-\frac{p_0(1+\mu Z)^2}s-\frac4{sp_0^3}
+     +\mu(B+Z-tB')\\
+ &\le -p_0+\frac{s}{4p_0}-1-\frac4{sp_0^3}
+     +\mu(B-aB')\\
+ &\le -2+\mu(B-aB')<0 .
+\end{align*}
+The first estimate completes the square in $\mu Z$.
+The next uses $s\le4$ and $p_0+p_0^{-3}-p_0^{-1}\ge1$.
+Finally $B\le(\sqrt{17}-3)/2$ by the stationary root,
+$-aB'\le B_0<3/8$ and $\mu\le2$. Thus $C(t)\ge C(a)>0$
+throughout the allowed interval, proving Eq.~\eqref{eq:ratio-coupling}
+without requiring $A$ to be monotone.
+
+At $A=5/3$ one has $H=1/3$, $V=4/3$, and $T=N$ gives
+$y=4$, the limiting uniform-sphere value. Equation~\eqref{eq:ratio-vac}
+and $T<N$ give
+\[
+ \frac{\mathcal L}{L_2^{\rm B}}
+ \ge 1+\frac{N-T}{128/27}
+ >1+\frac49Z .
+\]
+Here $i^2$ is proportional to $[(b+2)/(b+3)]^2$, concave
+for $b>0$. Its tangent at $B$ gives
+\[
+ \frac{i^2}{i_*^2}
+ \le 1+\frac{2Z}{(B+2)(B+3)}
+ \le 1+\frac Z4 ,
+\]
+since $(B_0+2)(B_0+3)=8$. Therefore
+$\mathcal L>\mathcal R_*i^2$ at every crossing of $A=5/3$.
+
+\subsection{Propagation to the surface}
+
+It remains to exclude a contact $\mathcal L=\mathcal R_*i^2$
+for $1<A\le5/3$. In this range $H\ge1/3$, $c\le4/9$,
+and
+\[
+ c^2 i<\frac{1+3H}{(1+H)(1+2H)}\le\frac9{10},
+\]
+by $b<2$ and monotonicity of the displayed fraction.
+At contact put $p_*=\mathcal R_*i^2V^5/A$. Since
+$V/A\le4/5$,
+\[
+ p_*<\frac{(9/10)^2(4/5)3^4}{240}<\frac29 .
+\]
+Using $U\ge V^5/(5A)$ in Eq.~\eqref{eq:ratio-vac} gives
+\begin{align*}
+ \frac{4A-y}{A}
+ &=\frac{15p_*}{1+15\mathcal L U}
+ \le\frac{15p_*}{1+3p_*}<2,\\
+ -\partial_T\mathcal L
+ &=\frac{(1+15\mathcal L U)^2}{15V^7}.
+\end{align*}
+
+Both functions in Eq.~\eqref{eq:ratio-vac} are constant on
+vacuum trajectories. Subtracting their rates at $t=V$ to
+eliminate their $A$ derivatives yields
+\begin{align}
+ \frac{A\dot{\mathcal L}}{V-t}
+ ={}&(V+t)(-\partial_T\mathcal L)\nonumber\\
+ &\times\left[y^2(V^2/t^2+2)-4-2Ay\right],
+ \label{eq:ratio-rate-L}\\
+ \frac{A\dot i}{V-t}
+ ={}&i_b\left[4b+\frac{2(V+t)}{V^2}\Phi\right],
+ \label{eq:ratio-rate-i}\\
+ \Phi={}&2+(A-4V)b-b^2 .\nonumber
+\end{align}
+Here $i_b=\partial i/\partial b$ at fixed $A$.
+Use the continuous extensions of the right sides at $t=V$.
+Since $y>2A$ at contact, Eq.~\eqref{eq:ratio-rate-L}
+is at least $4A^2/(15V^6)$.
+
+For Eq.~\eqref{eq:ratio-rate-i}, the inertia $4$ corresponds
+to $b_K=3H/(1-8c^3)-1/H$. We have $b>b_K>0$ and
+$b_K'(A)<0$ by Eq.~\eqref{eq:resp-bh}. The bracket decreases
+in $b$ because $A-2V-2b_K<0$. For $A\le2V$ this is
+immediate, and otherwise use $b_K\ge3H-1/H=2A-4V$.
+At $b_K$ the bracket increases in $t$ since
+$\Phi(A,b_K)=-V^2b_K'>0$. Also $i_b$ is positive and
+decreasing in $b$. Thus
+\[
+ \frac{A\dot i}{V-t}\le 4i_b(A,b_K)(b_K-Vb_K')
+ =\frac{4H^4(3-2H^2)}{c^3},
+\]
+where the last equality uses $V H'=-H$.
+The resulting upper bound for
+$2\mathcal R_* i A\dot i/(V-t)$ divided by the lower
+bound for $A\dot{\mathcal L}/(V-t)$ is at most
+\[
+ \frac{30\mathcal R_* c(3-2H^2)}{(AH)^2}<1 ,
+\]
+using $AH=1-c\ge5/9$ and $c\le4/9$.
+
+Hence the rate of $\mathcal L-\mathcal R_*i^2$ divided by
+$V-t$ is strictly positive at a proposed first contact.
+This also excludes first contact at the surface. The divided
+rate would be positive just inside it, where $V-t>0$.
+The outer interval starts either at the regular center or at
+the last crossing of $A=5/3$, with strict positivity in
+both cases. This proves Eq.~\eqref{eq:ratio-sharp}. The regular
+uniform spheres approaching $C=4/9$ give sharpness by simultaneous
+convergence of the two responses.
+
+\subsection{Allowing density inversions}\label{sec:free-ratio}
+
+Without the mean-density ordering we obtain the nonoptimal bound
+\begin{equation}
+ \frac{\Lambda_2}{\bar I^2}>\lambda_0:=7/6250=0.001120 .
+ \label{eq:ratio-free}
+\end{equation}
+Two estimates suffice. Deep in the field the electric bound
+and the inertia ceiling overlap. In the remaining region we
+compare the two rates directly.
+
+\paragraph{The inner estimate.}
+At any interior sphere the strict electric comparison in
+Ref.~\cite{PaperIII}, Secs.~V--VI, gives
+$\mathcal L>L_2^{\rm F}>0.018131$.
+Indeed its electric flux is below its reference curve at the
+same $A$. The vacuum readout decreases with the flux and its
+value on that curve is at least $L_2^{\rm F}$, by the
+fixed-compactness comparison of that work. This uses a point
+on a comparison curve, with no truncation of the physical star.
+
+Choose $H_0=3/16$, or $A_0=265/96$. At $A\ge A_0$ we have
+$b<b_{\rm up}(A_0)<47/100$ by Eq.~\eqref{eq:upper-inertia}
+and Appendix~\ref{sec:values}. At fixed $b=47/100$ the partial
+derivative $i_A=i_b\Phi/V^2$ is negative there. Thus
+\[
+ i<i(A_0,47/100)<4.022,\qquad
+ \frac{\mathcal L}{i^2}>\frac{0.018131}{4.022^2}>\lambda_0 .
+\]
+
+\paragraph{The outer estimate.}
+Use $q=V/A$, $j_c=c^2i$, so
+$0<q\le247/265$, $0<j_c<1$ by Eq.~\eqref{eq:inertia-simple}.
+On a proposed contact $\mathcal L=\lambda_0i^2$ write
+\begin{align*}
+ u&=15\lambda_0q(1+q)^2j_c^2,\quad d=(1-q)^2+u f(q),\\
+ f(q)&=\frac{AU(V)}{V^5}
+ =\int_0^1\frac{v^4\,\mathrm{d}v}{\sqrt{1-q^2(1-v^2)}}.
+\end{align*}
+Then $1+15\mathcal L U=d/(1-q)^2$ and $y/A=4-u/d$.
+Divide the rate of $\ln(\mathcal L/i^2)$ in
+Eqs.~\eqref{eq:ratio-rate-L} and~\eqref{eq:ratio-rate-i} by
+$V^2-t^2$ after multiplying by $A$.
+Using $V^2/t^2\ge1$ and $1/(V+t)\le1/V$ gives the lower bound
+\begin{align*}
+ &\frac{(3y^2-2Ay-4)(1+15\mathcal L U)^2}{15V^7\mathcal L}\\
+ &\qquad-\frac{4i_b}{V^2i}\left[2+(A-2V)b-b^2\right],
+ \qquad i_b=\frac{(1-2cj_c)^2}{6Hc^3}.
+\end{align*}
+Multiplication by the positive factor
+$15\lambda_0 c^3j_c^2(1-q)^2(1+q)^4/H$ reduces this to
+\begin{align}
+ \mathcal E={}&(36+4q^2)d^2-22ud+3u^2\nonumber\\
+ &-10\lambda_0 q j_c(1-q)(1+q)^2\,g_0 ,\nonumber\\
+ g_0={}&9(1-q^2)-18j_c(1-q)-(1+q-2qj_c)^2 .
+ \label{eq:ratio-poly}
+\end{align}
+Here $c=q/(1+q)$, $H^2=(1-q)/(1+q)$ and
+$b=3H/(1-2cj_c)-1/H$.
+
+For an exact sign check replace $f$ by its lower sum
+$f_5=\sum_{m=0}^5 a_m q^{2m}$, with
+$a_0=1/5$ and $a_{m+1}=a_m(2m+1)/(2m+7)$, obtained
+by expanding the integral. At this lower value of $d$,
+the tensor Bernstein coefficients of $\partial_d\mathcal E$
+in degree $(15,2)$ exceed $17/100$, and those of
+$\mathcal E$ in degree $(28,12)$ exceed $1/200000$.
+These are finite rational inequalities on the stated rectangle,
+reproduced by \texttt{ratio.py}. For a power coefficient $p_{ij}$
+on the unit square the contribution to coefficient $(k,l)$ in
+degree $(m,n)$ is
+\[
+ p_{ij}\frac{\binom{k}{i}\binom{l}{j}}
+                  {\binom{m}{i}\binom{n}{j}},
+\]
+after rescaling $q$ by its upper endpoint. Positivity on the
+rectangle follows from the nonnegative basis. Convexity in $d$
+extends the sign to the exact integral. As above, the strict
+sign of the divided rate excludes contact even at the surface.
+Together the two regions prove Eq.~\eqref{eq:ratio-free}.

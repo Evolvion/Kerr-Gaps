@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="author" content="Jan Vorel">
+  <meta name="description" content="Compare a slowly rotating fluid star to a Kerr black hole. Explore the spin quadrupole gap, read Jan Vorel’s paper and trace the formal proofs in Lean.">
+  <meta name="referrer" content="no-referrer">
+  <title>How close can a star come to Kerr? · Jan Vorel</title>
+  <link rel="stylesheet" href="guide/main.css">
+  <script defer src="guide/main-data.js"></script>
+  <script defer src="guide/main.js"></script>
+</head>
+<body class="tg-home">
+<a class="tg-skip" href="#content">Skip to content</a>
+<header class="tg-mast">
+  <div class="tg-bar">
+    <a class="tg-brand" href="index.html">
+      <svg viewBox="0 0 36 36" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <circle cx="18" cy="18" r="15"/><ellipse cx="18" cy="18" rx="8" ry="15" transform="rotate(45 18 18)"/>
+        <path d="M7.4 28.6 28.6 7.4"/><circle cx="23.3" cy="12.7" r="3" fill="#b14b23" stroke="none"/>
+      </svg>
+      Kerr gaps
+    </a>
+    <nav aria-label="Paper guide">
+      <a href="index.html#simulator">Simulator</a>
+      <a href="index.html#proof">Proof guide</a>
+      <a href="letter.html">Read paper</a>
+      <a href="lean.html">Lean</a>
+      <a href="letter.html#sec-values">Appendix</a>
+    </nav>
+    <a class="tg-pdf" href="Kerr-Gaps.pdf">Paper PDF</a>
+  </div>
+</header>
+<main id="content" class="tg-wrap" tabindex="-1">
+  <section class="intro" aria-labelledby="headline">
+    <div>
+      <p class="kicker">Jan Vorel <span>27 December 2026</span></p>
+      <h1 id="headline">How close can a star come to <em>Kerr?</em></h1>
+    </div>
+    <div class="lead">
+      <p>Give a slowly rotating star and a black hole the same mass and angular momentum. They drag space around them equally at first order in spin. What gives the star away?</p>
+      <p>Its quadrupole, the first sign of flattening in the exterior gravitational field. If the mean density inside each sphere never rises outwards, its magnitude exceeds Kerr’s by <strong>more than 2.1242%</strong>.</p>
+    </div>
+  </section>
+  <noscript><p>Enable JavaScript to move the sliders. The <a href="letter.html">full paper</a>, proof guide below and <a href="Kerr-Gaps.pdf">PDF</a> are available without it.</p></noscript>
+  <p id="data-error" hidden>Could not load the models. Open the complete guide folder or see <a href="letter.html#fig-profiles">Figure 1</a>.</p>
+  <section class="lab" id="simulator" aria-labelledby="model">
+    <div class="sky">
+      <div class="skybar"><h2 id="model">Compress a uniform star</h2><span id="state">Regular star</span></div>
+      <div class="pictures">
+        <figure>
+          <svg id="sphere" viewBox="0 0 250 246" role="img" aria-labelledby="sphere-title">
+            <title id="sphere-title">Pressure inside the star at fixed mass</title>
+            <defs>
+              <radialGradient id="heat"></radialGradient>
+              <radialGradient id="aura"><stop offset=".65" stop-color="#7bdad6" stop-opacity=".36"/><stop offset="1" stop-color="#7bdad6" stop-opacity="0"/></radialGradient>
+            </defs>
+            <g id="ball" transform="translate(125 122)">
+              <circle r="124" fill="url(#aura)"/>
+              <circle r="100" fill="url(#heat)" stroke="#a9f4f3" stroke-width="1.1"/>
+              <g fill="none" stroke="#fff" opacity=".27"><circle r="25"/><circle r="50"/><circle r="75"/></g>
+              <path d="M0 0 H100 M100 -4 V4" stroke="#fff" fill="none" stroke-opacity=".85" stroke-width="1.5"/>
+              <circle r="3" fill="white"/>
+            </g>
+            <g id="radius-label" fill="white" text-anchor="middle" font-size="16"><text x="0" y="0" font-style="italic">R</text></g>
+          </svg>
+          <figcaption>Radius <strong id="radius">2.667 M</strong></figcaption>
+        </figure>
+        <figure>
+          <svg id="gap" viewBox="0 0 320 246" role="img" aria-label="Quadrupole excess above Kerr on a logarithmic scale versus compactness"></svg>
+          <figcaption>Excess above Kerr <span>· log scale</span></figcaption>
+        </figure>
+      </div>
+      <div class="radius">
+        <div class="row"><label for="compact">Compactness <i>M/R</i></label><output for="compact" id="compact-value">0.375</output></div>
+        <input id="compact" type="range" min="0" max="105" step="1" value="35">
+        <div class="presets" role="group" aria-label="Choose compactness">
+          <button type="button" data-index="0">0.340</button>
+          <button type="button" data-index="35" aria-pressed="true">3/8</button>
+          <button type="button" data-index="80">0.420</button>
+          <button type="button" data-index="105">4/9 limit</button>
+        </div>
+      </div>
+    </div>
+    <div class="readout">
+      <h2>Quadrupole excess</h2>
+      <output for="compact" id="excess" aria-live="polite">+27.7252%</output>
+      <p id="finding">Here the central pressure equals the energy density. A little more compression takes the model beyond that restriction.</p>
+      <dl class="observables">
+        <div><dt>Spin quadrupole <i>Q̄</i></dt><dd id="quad">1.27725</dd></div>
+        <div><dt>Moment of inertia <i>Ī</i></dt><dd id="inertia">4.65489</dd></div>
+        <div><dt>Electric tide <i>Λ</i><sub>2</sub></dt><dd id="tide">1.68660</dd></div>
+        <div><dt>Central pressure <i>p</i><sub>c</sub> / <i>ε</i></dt><dd id="pressure">1</dd></div>
+      </dl>
+      <details class="definition">
+        <summary>Show magnetic tides and definitions</summary>
+        <dl class="observables">
+          <div><dt>Static <i>S</i><sub>2,+</sub></dt><dd id="static">1.07306</dd></div>
+          <div><dt>Irrotational <i>S</i><sub>2,−</sub></dt><dd id="irrot">−2.00429</dd></div>
+        </dl>
+        <p>All values are dimensionless. The sign of the magnetic tide depends on the motion allowed in the fluid. The paper compares its magnitude. <a href="letter.html#eq-resp-q">See the normalization.</a></p>
+      </details>
+      <a class="action" href="letter.html#thm-spin">Read Theorem 1 →</a>
+    </div>
+  </section>
+  <div class="context-grid">
+    <div><h3>What changes in the picture?</h3>
+      <p>The sphere is the background before rotation. Its radius shrinks at fixed mass. Warmer colors show larger pressure as a fraction of energy density plus pressure. The plotted excess is 100(<i>Q̄</i> − 1), with <i>Q̄</i> = 1 for Kerr.</p></div>
+    <div><h3>Can you reach the last point?</h3>
+      <p>Only as a limit. The slider follows 105 finite-pressure solutions of the <a href="checks/regular.py">stellar equations</a>. At 4/9 the central pressure diverges, so the open circle uses a <a href="lean.html#UniformDigits">separate limiting calculation</a>.</p></div>
+  </div>
+  <section class="chapter" id="assumptions" aria-labelledby="bounds-title">
+    <div class="splithead">
+      <h2 id="bounds-title">Which stars does the bound cover?</h2>
+      <p>The paper compares uniformly and slowly rotating perfect fluids in general relativity. Each background is regular, spherical and isotropic. The answer depends on what the fluid may do inside. <a href="letter.html#sec-classes">Read the assumptions.</a></p>
+    </div>
+    <div class="bounds">
+      <div><h3>No density ordering</h3><strong>0.6300% to 0.6374%</strong><p>The infimum lies in this interval. A lower bound excludes the region below it. A trial family approaches a value near the upper end.</p><a href="letter.html#sec-quad-f">Lower bound</a> · <a href="letter.html#sec-trial">Trial family</a></div>
+      <div><h3>Mean density never rises</h3><strong>2.124205…%</strong><p>This is the exact limiting excess, rounded here. Uniform spheres approach it. Every regular member of this class stays strictly above it.</p><a href="letter.html#sec-quad-inner">Sharp comparison</a></div>
+      <div><h3>Pressure ≤ energy density</h3><strong>Greater than 5%</strong><p>This restriction works even with density inversions. The exact best bound for this class remains open.</p><a href="letter.html#sec-energy">Pressure comparison</a></div>
+    </div>
+    <p class="figure-note">The three statements can overlap. Apply the strongest one whose assumptions hold. The optimum for causal, radially stable stars remains open.</p>
+  </section>
+  <section class="chapter" id="shells" aria-labelledby="shell-title">
+    <div class="splithead">
+      <h2 id="shell-title">Does one star minimize everything?</h2>
+      <p>Remove the restriction on mean density and the answer changes. The curves show three different ways of concentrating mass to minimize inertia or a magnetic tide. Choose one radius and compare the mass inside it.</p>
+    </div>
+    <div class="charts">
+      <div class="plotpanel">
+        <h3>Enclosed mass fraction <i>m/M</i></h3>
+        <div class="chartlegend" aria-hidden="true"><span class="inertia-color">Inertia</span><span class="static-color">Static tide</span><span class="irrot-color">Irrotational tide</span></div>
+        <svg id="constraint-chart" viewBox="0 0 600 282" role="img" aria-label="Three limiting mass profiles for the unrestricted density class, in units of total mass"></svg>
+        <div class="row"><label for="shell">Radius <i>r/M</i></label><output for="shell" id="shell-value">2.025</output></div>
+        <input type="range" id="shell" min="1960" max="2080" value="2025" step="1">
+        <div class="presets" role="group" aria-label="Choose a radius">
+          <button type="button" data-shell="2000">2.000</button>
+          <button type="button" data-shell="2025" aria-pressed="true">2.025</button>
+          <button type="button" data-shell="2050">2.050</button>
+          <button type="button" data-shell="2075">2.075</button>
+        </div>
+      </div>
+      <div class="explanation">
+        <h3>Inside this radius</h3>
+        <p>Each row gives the mass fraction for the profile that minimizes the named response.</p>
+        <dl aria-live="polite">
+          <div><dt class="inertia-color">Inertia</dt><dd id="mass0">—</dd></div>
+          <div><dt class="static-color">Static magnetic tide</dt><dd id="mass1">—</dd></div>
+          <div><dt class="irrot-color">Irrotational magnetic tide</dt><dd id="mass2">—</dd></div>
+        </dl>
+        <p id="chart-reading"></p>
+        <a href="letter.html#sec-arc-incompatibility">Why the profiles separate →</a>
+      </div>
+    </div>
+    <p class="figure-note">The curves interpolate <a href="paper/figure.py">Figure 1(b)</a> in units of total mass. They describe limiting mass profiles. A regular star can have a dilute atmosphere beyond the part carrying almost all of its mass.</p>
+  </section>
+  <section class="chapter" id="proof" aria-labelledby="proof-title">
+    <div class="splithead">
+      <h2 id="proof-title">Follow the proof</h2>
+      <p>Start with the quantity measured outside. Work inwards to the pressure in each shell. Then ask what a sequence of stars would have to do to come close to equality.</p>
+    </div>
+    <div class="steps">
+      <details open><summary>1. Give the star and the black hole the same spin</summary>
+        <div><p class="formula">Q̄ = lim<sub>Ω→0</sub> (−MQ / J²)</p>
+        <p>The leading exterior frame dragging only measures angular momentum. The quadrupole appears at second order. Dividing by the square of the angular momentum gives a finite number to compare with Kerr’s value of one. <a href="letter.html#eq-defs">Definitions</a> · <a href="lean.html#HartleHistory">Lean inputs</a></p></div></details>
+      <details><summary>2. Remove an arbitrary tidal field</summary>
+        <div><p class="formula">v<sub>2</sub> − (v<sub>e</sub> / h<sub>e</sub>) h<sub>2</sub></p>
+        <p>The equations for rotational distortion let us add a multiple of the regular tidal solution. Both terms here then change by the same amount. Subtracting them isolates the forced response and gives one quantity to follow across interfaces. <a href="letter.html#eq-quad-data">Projection</a> · <a href="lean.html#Projection">Lean identity</a></p></div></details>
+      <details><summary>3. Find the contribution of a pressurized shell</summary>
+        <div><p class="formula">V − t = 2P / (V + t)</p>
+        <p>Here <i>P</i> = 4π<i>r</i>²<i>p</i>. This factor is positive inside and vanishes in vacuum. The hard step is proving that its multiplier has the right sign throughout the allowed range. The spin excess exceeds Λ<sub>2</sub>/Ī² by more than 9/2000. <a href="letter.html#eq-quad-gap">Sign calculation</a> · <a href="lean.html#SpinSources">Lean source terms</a></p></div></details>
+      <details><summary>4. See why density ordering sharpens the result</summary>
+        <div><p class="formula">Q̄ &gt; 1.021242052548…</p>
+        <p>Inertia and the electric tide respond to the same change in the interior geometry. Bounding how far they can move apart allows a comparison with the limiting uniform sphere. A sequence of regular spheres approaches the bound as its central pressure grows. <a href="letter.html#eq-ratio-coupling">Coupling</a> · <a href="lean.html#HartleInfima">Lean sharpness assumptions</a></p></div></details>
+      <details><summary>5. Ask what near equality tells us about the interior</summary>
+        <div><p class="formula">m/M → min{(4r / 9M)³, 1}</p>
+        <p>With nonincreasing mean density, approaching the spin bound forces the enclosed mass profile towards the uniform limit at fixed <i>r/M</i>. Inertia and the three quadrupolar tides follow. The surface can still move through a dilute atmosphere. <a href="letter.html#sec-rigid-q">Near equality</a> · <a href="lean.html#HartleRigidity">Lean mass profile</a></p></div></details>
+    </div>
+  </section>
+  <section class="chapter split" aria-labelledby="review">
+    <div><h2 id="review">Review the argument</h2>
+      <p>Open any numbered equation for a short explanation, supporting calculations and relevant proof links. Save notes in your browser, export them or draft an email about a selected passage.</p>
+      <a href="letter.html" class="action">Read the annotated paper →</a></div>
+    <div><h3>What does Lean check?</h3><p>The formalization starts with the stellar equations and matching conditions. It covers the spin lower bounds and the ordered quadrupole limits. The sharpness statements assume a regular uniform family exists.</p>
+      <p>The unrestricted trial family, general multipole argument and first variations require separate review. <a href="lean.html">Explore Lean</a> · <a href="letter.html#sec-values">Appendix A</a></p>
+    </div>
+  </section>
+</main>
+<footer class="tg-footer"><div class="tg-wrap">
+  <span>Jan Vorel · <a href="mailto:jan.vorel@evolvion.com">jan.vorel@evolvion.com</a></span>
+  <nav aria-label="Project resources"><a href="Kerr-Gaps.pdf">Paper PDF</a><a href="letter.html#references">References</a><a href="https://github.com/Evolvion/Kerr-Gaps">GitHub repository</a></nav>
+</div></footer>
+</body>
+</html>

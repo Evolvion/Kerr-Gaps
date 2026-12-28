@@ -1,0 +1,167 @@
+\subsection{Why the spin quadrupole selects a different star}
+\label{sec:variation}
+
+We now show that every free profile selected by an axial
+or electric response can be improved for $\bar Q$. This
+will make the distinction independent of how accurately we
+can locate $q_{\rm F}$.
+
+\paragraph{Varying the fluid.}
+Let $\mathrm d\lambda=\mathrm d\tau/A$, so a prime in
+this subsection denotes $\mathcal D$. Put
+\[
+ y=(A,b,T,Q_p)^{\top},\qquad y'=f(y,s),\qquad s=t.
+\]
+Use the rotational dipole for $b$ even on profiles
+optimizing a different response. The vector field is
+given by Eqs.~\eqref{eq:ratio-flow} and~\eqref{eq:quad-flow}.
+The arc starts at $\lambda=0$ from
+\begin{equation}
+ y_0=\left(3,\frac{\sqrt{33}-5}2,16,
+      \frac{659}{96}+\frac{31\sqrt{33}}{32}\right)^{\top},
+ \quad s(0)=2 .
+ \label{eq:qstart}
+\end{equation}
+Here $f(y_0,2)=0$ and $s'>0$. All these arcs have
+$A'<0$ on the open fluid interval.
+
+Change $s(\lambda)$ by a small smooth function with compact
+support in the open interval. Continue the unperturbed input
+smoothly just past the reference exit. Both signs of any
+such variation preserve $s'>0$, $A'<0$ away from the unchanged
+start, $h'<0$, positive density and the transverse first zero
+of pressure. The exit time is allowed to change. The perturbed
+limit is still approached by regular stars. Use its own
+increasing $w=s/A$ in elapsed $\tau$ in the construction of
+Sec.~\ref{sec:trial}.
+
+\paragraph{A necessary stationarity test.}
+Write $d(y)$ for the value of $\widehat\delta$ given by
+$Q_p=\mathcal P^{\,0}_{\widehat\delta}$ with the vacuum
+readout at $A$. At the surface $s=V(A)$, so
+$\nabla d\cdot f=0$ by vacuum invariance. The motion of
+the exit therefore contributes zero to the first variation.
+With $\lambda_R$ the unperturbed exit and
+$J_f=\partial_y f$, solve the row equation
+\[
+ p'=-p J_f,\qquad p(\lambda_R)=\nabla d(y(\lambda_R)).
+\]
+The fourth component is strictly positive at the exit
+by the matching multiplier and stays positive since
+$p_4'=-L_Qp_4$.
+Differentiating $p\,\delta y$ gives the variation
+$\int_0^{\lambda_R}p\,f_s\,\delta s\,\mathrm d\lambda$.
+A stationary profile would thus satisfy $p f_s=0$ identically.
+
+Let $\Phi(\lambda)$ solve $\Phi'=-\Phi J_f$ with
+$\Phi(0)=\mathrm{Id}$. Then $p=p(0)\Phi$. In particular
+$p(0)$ must annihilate all four columns of
+\begin{equation}
+ \mathbf C=\big[U,\ U',\ U'',\ U'''\big]_{\lambda=0},
+ \qquad U=\Phi f_s .
+ \label{eq:columns}
+\end{equation}
+The reference arcs are smooth from the right at zero, so
+the identity $pf_s=0$ forces all these right derivatives to vanish.
+
+\paragraph{All orders.}
+For axial responses $s'=sK$ with $K$ from
+Eq.~\eqref{eq:free-root} and Eq.~\eqref{eq:arc-hk}.
+For the electric profiles set $j=2s^2/(A^2-1)$ and take
+$Y$ to be the positive root of
+\[
+ (2j-1)Y^2-jAY-(\ell-1)(\ell+2)=0 .
+\]
+Changing coordinates in the free equation of
+Ref.~\cite{PaperIII}, Sec.~V, gives $s'=sK$ with
+\[
+ K=(2j-1)Y-\frac{j}{4Y}-\frac{A(j-1)}2 .
+\]
+In the notation of that reference $K=A[D_j-2(j-1)]/2$.
+Since $1\le j\le2$ and $\lambda_\ell=(\ell-1)(\ell+2)\ge4$,
+its estimate $D_j\ge j-1+7\sqrt{\lambda_\ell}/12$
+gives $K\ge A/12>0$ also on the electric arcs.
+
+For a reproducible polynomial test put
+\begin{align*}
+ v&=2K,\quad a=v(K+2K_s),\\
+ d_3&=v^2(2K_s+2K_{ss})+a(K+2K_s)-16vK_A ,
+\end{align*}
+where the right sides are evaluated at $A=3$, $s=2$.
+These are $s',s'',s'''$ since $A'=0$ and $A''=-8v$ there.
+Write $F=f_s(y_0,2)$. In the Taylor expansion of
+$\Phi f_s$ through degree three use
+$y'=0$, $y''=vF$, and
+$y'''=aF+v^2 f_{ss}+vJ_fF$. This specifies every entry of
+Eq.~\eqref{eq:columns} by differentiation at a single point.
+
+Set $P(x)=\det\mathbf C$ in the two axial rows below
+and $P(x)=x^5\det\mathbf C$ in the electric row. Use
+\[
+ x=\begin{cases}
+ \sqrt{(2\ell+1)^2+24} & \text{dipole or static},\\
+ \sqrt{(2\ell+1)^2-8} & \text{irrotational},\\
+ \ell+2 & \text{electric}.
+ \end{cases}
+\]
+The following finite test records the sign of \emph{every}
+power coefficient in $u$ after each substitution.
+\[
+ \setlength{\arraycolsep}{3pt}
+ \begin{array}{lccc}
+ \text{Family}&\text{Polynomial}&\text{Degree}&\text{Sign}\\ \hline
+ + & P(7+u)&5&-\\
+ - & (1+u)^5P((4+21u)/(1+u))&5&+\\
+ - & P(22+u)&5&-\\
+ \text{electric} & P(5+u)&10&-
+ \end{array}
+\]
+The calculation in \texttt{selection.py} uses rational
+operations with $\sqrt{33}$ adjoined. For the irrotational
+family $2\le\ell\le10$ gives $4<x<21$ and $\ell\ge11$
+gives $x>22$. Thus $u\ge0$ covers every case except the
+dipole and the electric quadrupole.
+
+\paragraph{The two rank exceptions.}
+On each exceptional arc an interior variation moves one
+pair, $(A,b)$ or $(A,T)$, only tangentially to first order.
+This forces two rows of $\mathbf C$ to be proportional.
+Take $i=2$ on the dipole arc and $i=3$ on the electric
+quadrupole arc. Put $r_i=(\partial_s f_i)/(\partial_s f_1)$,
+so $r_2=b/s$ and $r_3=-2-T^2/(2s^4)$. On each respective
+arc $f_i=r_i f_1$. For the dipole this is Eq.~\eqref{eq:free-arc}.
+For the electric quadrupole $T=s^2Y$~\cite{PaperIII}, so
+\[
+ f_3-r_3 f_1=\tfrac12(A^2-1)[4+jAY-(2j-1)Y^2]=0 .
+\]
+Differentiating $f_i=r_i f_1$ cancels the terms in $s'$.
+Dividing by $f_1<0$ in the open interval gives
+$r_i'=\partial_A f_i+r_i(\partial_{y_i}f_i-\partial_A f_1)$.
+Thus the normal row $n_i=\mathbf e_i^\top-r_i\mathbf e_1^\top$
+satisfies $n_i'+n_iJ_f=(\partial_{y_i}f_i)n_i$.
+The explicit slopes extend smoothly to zero, so
+\[
+ n_i(0)\Phi(\lambda)=
+ \exp\!\left[-\int_0^\lambda \partial_{y_i}f_i\,\mathrm d\lambda'\right]
+ n_i(\lambda)
+\]
+annihilates $f_s$ throughout the arc. Hence the respective
+initial covectors $(-B_0/2,1,0,0)$ and $(10,0,1,0)$
+annihilate $\mathbf C$. Delete row $i$ in each case.
+The first three columns have respective determinants
+\[
+ -\frac{11313952}{3}-327584\sqrt{33},\quad
+ \frac{112632177-19955425\sqrt{33}}{256}.
+\]
+Both are nonzero. Even in these two cases a left annihilator
+must have fourth component zero, contradicting $p_4(0)>0$.
+
+Consequently some interior variation strictly reduces the
+spin quadrupole on each of the reference profiles. Regular
+approximation gives $q_{\rm F}<\bar Q_{\rm ref}$ for each
+one. Together with Eq.~\eqref{eq:q-selection} this excludes
+simultaneous approach to the spin infimum and any one of
+the other infima. For the compactness ceiling the direct
+surface value from Eq.~\eqref{eq:qstart} is
+$1.006412618404\ldots$, strictly above the trial of
+Sec.~\ref{sec:trial}. This proves the assertion for $\mathcal F$ in Theorem~\ref{thm:rigidity}.

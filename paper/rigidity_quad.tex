@@ -1,0 +1,158 @@
+\subsection{What near equality of the spin quadrupole fixes}
+\label{sec:rigid-q}
+
+Suppose a sequence in $\mathcal B$ has
+$\delta_j=\bar Q_j-1\to\delta_{\rm B}$. Then the enclosed
+mass converges uniformly in mass units to that of the limiting
+uniform sphere. Moreover $\bar I$, $\Lambda_2$ and both
+$S_{2,\sigma}$ converge to their values on that sphere.
+
+\paragraph{Recovering the profile.}
+Fix $A_0>1$ sufficiently close to one. All late members
+cross $A_0$, since otherwise Sec.~\ref{sec:quad-outer} would
+give $\delta_j>21243/10^6$. Set $\tau=0$ at the last
+crossing, allowing it to be in the vacuum exterior.
+On the tail $\tau\ge0$ define $\widehat\delta$ by
+$Q_p=\mathcal P^{\,0}_{\widehat\delta}$. We have
+$\delta_{\rm B}<\widehat\delta\le\delta_j$. The lower
+inequality follows from the composite comparison. For
+the upper one, a strict excess above the fixed level
+$\delta_j$ would persist into the exterior, where matching
+requires equality.
+
+Write $\asymp$ for two-sided bounds by fixed positive
+multiples. On $1<A\le5/3$, Eq.~\eqref{eq:quad-outer}
+has right side comparable to $V-t$, uniformly for the
+indicated levels. Indeed both certified endpoint bounds
+stay positive after division by the clearing factors,
+which are bounded above. For the upper estimate use
+$T/t^2<10$ and $H\ge1/3$ to bound $\theta$.
+Also $M_{\rm e}\asymp1$ there by the series for
+$V_{\rm e},H_{\rm e}$. Equation~\eqref{eq:ratio-vac} gives
+$W-4H=2ic^3(W-H)$, with $W-H\asymp1$ and $c\asymp V$.
+Thus
+\begin{align}
+ \partial_\delta\mathcal P_\delta^{\,0}
+ &=5(W-4H)^2 M_{\rm e}/288\asymp i^2V^6,\nonumber\\
+ \dot{\widehat\delta}&\asymp\frac{V-t}{i^2 V^6}.
+ \label{eq:rigid-q-rate}
+\end{align}
+The second line follows by differentiating the defining
+equality and using Eq.~\eqref{eq:quad-outer} at the current
+level. Since $i<c^{-2}$, this controls $(V-t)/V^2$ from
+above by a constant times $\dot{\widehat\delta}$.
+The integral of the latter is at most
+$\delta_j-\delta_{\rm B}$. Equation~\eqref{eq:arc-mass}
+therefore fixes the outer scale as in Sec.~\ref{sec:rigidity}.
+
+At $\tau=0$ the difference from the composite level tends
+to zero. Its equation has bounded linear coefficient
+$L_Q/A$ and forcing bounded below by a positive multiple
+of $\min\{V,(A+1)/2\}-t$. For the inner part this uses
+the $0.17$ bound in Sec.~\ref{sec:quad-inner}.
+The argument of Eq.~\eqref{eq:arc-interior-cost} now gives
+local convergence of the geometry and uniform convergence
+of the enclosed mass. At the normalized crossing the
+projected responses also converge. Indeed on every compact
+time interval their bounded rates give subsequential limits
+solving the reference equations. The bounded positive
+past solution for each axial slope is unique, as proved in
+Sec.~\ref{sec:comparison}. On the uniform segment the electric flux
+is $T=(A+1)^2$ by Sec.~\ref{sec:quad-inner}. Forward
+uniqueness fixes the subsequent vacuum continuation.
+
+\paragraph{Controlling the observed quadrupoles.}
+On the tail the estimate following Eq.~\eqref{eq:ratio-rate-i}
+gives $\dot i\le C_1(V-t)/V^3$. Hence
+\[
+ \frac{\mathrm{d}}{\mathrm{d}\tau}\frac1i
+ \ge -C_2 V^3\dot{\widehat\delta}.
+\]
+Since $i(0)\to i_*$, the inertia stays uniformly bounded
+and its final value tends to $i_*$ by the sharp lower bound.
+By Eq.~\eqref{eq:rigid-q-rate} we have
+\begin{equation}
+ \int_0^\infty\frac{V-t}{V^6}\,\mathrm{d}\tau\longrightarrow0 .
+ \label{eq:rigid-q-integral}
+\end{equation}
+Also $4(V-t)\le W-4H=O(V^3)$ since $\eta\ge0$.
+We may take $A_0$ close enough to one that $t\ge V/2$
+on the tail. The bound on $i$ above can be chosen to be
+$2i_*$ for any such fixed $A_0$ and all sufficiently large $j$.
+
+For bounded values of the vacuum responses,
+Eq.~\eqref{eq:ratio-rate-L} gives
+$|\dot{\mathcal L}|\le C_3(V-t)/V^6$.
+For the magnetic quadrupoles
+$|\dot{\widehat\gamma}|\le C_4(V-t)/V^5$ by
+Eq.~\eqref{eq:arc-tail-rate} and its defining equality.
+Indeed the Wronskian gives
+$|\partial_\gamma b^\gamma|\asymp V^5$ and
+Eq.~\eqref{eq:resp-far} gives $(b^\gamma)'=O(1/V)$,
+so the contact expression has bounded $t$ derivative.
+Apply these estimates up to the first exit from fixed
+neighborhoods of the limiting responses. Convergence at
+$\tau=0$ and Eq.~\eqref{eq:rigid-q-integral} exclude the
+exit and give the claimed convergence in the exterior.
+
+\paragraph{Why the order matters.}
+Higher multipoles need not converge. To each regular uniform
+core of mass one and radius above $9/4$, append an atmosphere
+of density $\varepsilon_R=R^{-17/2}$ out to $R$. Integrate
+the pressure inwards from zero. On the atmosphere
+\[
+ \varepsilon_R(1/r-1/R)\le p\le C_5\varepsilon_R/r .
+\]
+Indeed $m=1+O(\varepsilon_R R^3)$ and $h$ is bounded
+away from zero. Under any fixed bound on $p/\varepsilon_R$
+the pressure term $4\pi r^3p$ is $o(1)$, so integrating
+$|(\ln(1+p/\varepsilon_R))'|\le C_6/r^2$ closes a sufficiently
+large fixed bound. The lower estimate follows from $m\ge1$.
+For each fixed core, reintegrate the uniform interior at
+this nonzero boundary pressure, keeping its mass and radius
+fixed. As $R\to\infty$ regularity and $A<5/3$ at the base
+persist by continuity, and the isolated data are recovered.
+For the electric flux one can see continuity at the center
+by taking limits on fixed annuli. Two bounded nonnegative
+limits of $Y_T=T/t^2$ on the same core have difference $e$
+satisfying
+\[
+ \mathcal D e=(A-2\mathcal D\ln t-Y_{T,1}-Y_{T,2})e .
+\]
+Since $\mathcal D\ln t\to2$ and $A\to1$ at the regular
+center, boundedness in the past forces $e=0$.
+The same reasoning applies to $b$ and then to $Q_p$.
+The density is nonincreasing. On the atmosphere
+$P/t^2=O(\varepsilon_R r^3)=o(1)$, hence
+$\mathcal D A=2P-t^2<0$. On the far tail $V\asymp1/r$
+and $V-t=2P/(V+t)\le C_7\varepsilon_R r^2$, with a reverse
+bound up to constants on $[R/3,R/2]$. There
+$\mathrm d\tau=(A/h)\,\mathrm dr/r\asymp\mathrm dr/r$,
+so this interval has length bounded away from zero in $\tau$.
+Thus the change in
+$\widehat\delta$ is $O(\varepsilon_R R^8)=o(1)$ by
+Eq.~\eqref{eq:rigid-q-rate} and $i>4$, starting with cores
+close enough to the limiting sphere and arguing up to first
+exit at $21243/10^6$. A diagonal choice gives
+$\bar Q\to1+\delta_{\rm B}$.
+
+For any fixed $\ell\ge3$, a bounded subsequence of magnetic
+responses would allow Eq.~\eqref{eq:arc-tail-cost} on a
+sufficiently far tail, uniformly for the bounded range by
+Eq.~\eqref{eq:resp-far}. The sandwich of
+Eq.~\eqref{eq:arc-tail-order} then forces growth at least
+of order $\varepsilon_R R^{2\ell+3}$ on $[R/3,R/2]$, which
+diverges. For a bounded subsequence of electric responses the corresponding
+vacuum flux is $T_\ell^\gamma=V^2 y_\ell^\gamma$ with
+$y_\ell^\gamma\to\ell+2$ and
+$|\partial_\gamma T_\ell^\gamma|=O(V^{2\ell+3})$ by the
+exterior basis of Ref.~\cite{PaperIII}. The electric contact
+rate in magnitude is at least a constant times $V(V-t)$,
+since after factoring $V^2-t^2$ its signed factor is
+\[
+ (2+V^2/t^2)(y_\ell^\gamma)^2-2Ay_\ell^\gamma
+       -(\ell-1)(\ell+2)>0
+\]
+uniformly near $V=0$. The same sandwich forces growth at
+least of order $\varepsilon_R R^{2\ell+4}$, also divergent.
+Both bounded-subsequence assumptions therefore fail.

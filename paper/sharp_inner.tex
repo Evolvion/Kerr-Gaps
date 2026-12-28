@@ -1,0 +1,181 @@
+\subsection{The sharp quadrupole bound for nonincreasing mean density}
+\label{sec:quad-inner}
+
+In $\mathcal B$ the limiting uniform sphere minimizes the
+spin quadrupole as well. Denote its value of $\bar Q-1$ by
+$\delta_{\rm B}$. We prove
+\begin{equation}
+ \boxed{\bar Q>1+\delta_{\rm B}
+       =1.021242052548\ldots} .
+ \label{eq:quad-sharp}
+\end{equation}
+The fixed exterior level in Sec.~\ref{sec:quad-outer} covers
+$A\le5/3$. For larger $A$ we let the level follow the uniform
+core and allow for simultaneous departures of the tide and
+the inertia from that reference.
+
+Write $s=A+1$, $a=s/2$ and $N=s^2$ as in
+Eq.~\eqref{eq:ratio-coupling}. On the limiting uniform
+segment $t=a$, including the stationary case $A=3$, we have
+$\mathcal D N=(A-3)N$ and
+\[
+ \mathcal D(T-N)=(A-4-4T/N)(T-N).
+\]
+For $T\ge0$ the coefficient in $\tau$ is at most $-1/3$
+since $\mathcal D=A\,\mathrm d/\mathrm d\tau$ and $A\le3$.
+Any nonzero difference would grow without bound into the
+past. Thus every bounded nonnegative solution on the whole
+past interval has $T=N$, in particular $T=16$ at $A=3$.
+
+For a regular star with $5/3\le A<3$, write
+$Z=b-B(A)$ and $X=N-T$ for departures from this reference.
+Equations~\eqref{eq:quad-linear} and~\eqref{eq:ratio-coupling}
+give
+\begin{equation}
+ 0<Z<Z_m:=\frac{14-4A}{5}-B,\qquad
+ \frac{N^2 Z}{8+NZ}<X<N .
+ \label{eq:quad-inner-box}
+\end{equation}
+Write $S_Q(A,t,b,T)$ for the source in Eq.~\eqref{eq:quad-flow}
+with $W=b+2A$ and $h=A-t$. For
+$f=V^2-2a^2=s(A-3)/2$ the bounded reference value
+$\mathcal Q(A)$ of $Q_p$ solves
+\begin{equation}
+ f\mathcal Q'=-(6+2B)\mathcal Q+S_Q(A,a,B,N).
+ \label{eq:quad-core}
+\end{equation}
+It is unique since the homogeneous rate in the infinite past
+is strictly negative. At $A=5/3$, matching these data to
+vacuum defines $\delta_{\rm B}$ exactly. The enclosure in
+Sec.~\ref{sec:values} places it in $(0,21243/10^6)$.
+
+For the inner comparison take
+\begin{align}
+ \mathcal P_{\rm in}
+ &=\mathcal Q+L Z+\mu_2 Z^2-K(Z)X,\nonumber\\
+ K(Z)&=K_0+\nu Z+\chi Z^2 .
+ \label{eq:quad-inner-level}
+\end{align}
+Choose the five coefficients at $A=5/3$ by the polynomial
+identity $\mathcal P_{\rm in}=\mathcal P_{\delta_{\rm B}}^{\,0}$
+for all $b,T$. This is possible because the exterior level
+is affine in $T$, quadratic in $b$, and agrees at $X=Z=0$
+by the definition of $\delta_{\rm B}$. Continue by
+\[
+ K_0'=3/20,\qquad L'=15/8,\qquad
+ \mu_2'=\nu'=\chi'=0 .
+\]
+These slopes give strict margins in the sign tests below.
+
+\paragraph{Rate on the uniform ceiling.}
+Let
+\[
+ R(t)=(\mathcal D-L_Q)(Q_p-\mathcal P_{\rm in})
+     =S_Q+L_Q\mathcal P_{\rm in}-\mathcal D\mathcal P_{\rm in}.
+\]
+At $t=a$ we have $\mathcal D X=(A-8)X+X^2/a^2$ and
+$\mathcal D Z=-(A+2+2B+Z)Z$. Expand the source there as
+\begin{align*}
+ S_Q(A,a,b,T)={}&S_Q(A,a,B,N)+J_1Z+J_2 Z^2\\
+ &-X(u_0+u_1Z+u_2Z^2).
+\end{align*}
+The constant term of $R(a)$ cancels by Eq.~\eqref{eq:quad-core}.
+The Riccati terms cancel the powers $X^2$ and $Z^3$, leaving
+\begin{align}
+ R(a)&=Z D_*(Z)+X G_*(Z),\nonumber\\
+ D_*(Z)&=D_0+D_1 Z,\qquad
+ G_*(Z)=G_0+G_1Z+G_2Z^2 ,
+ \label{eq:quad-inner-rate}
+\end{align}
+where
+\begin{align*}
+ D_0&=(A-4)L-2\mathcal Q+J_1-fL',\\
+ D_1&=(2A-2+2B)\mu_2-L+J_2,\\
+ G_0&=(A-2+2B)K_0+\mathcal Q/a^2-u_0+fK_0',\\
+ G_1&=-4\nu+2K_0+L/a^2-u_1,\\
+ G_2&=-(A+6+2B)\chi+\nu+\mu_2/a^2-u_2 .
+\end{align*}
+It suffices by Eq.~\eqref{eq:quad-inner-box} to prove positivity
+of $G_*$ and $(8+NZ)D_*+N^2G_*$. The second test is where
+the joint bound on the two responses enters.
+
+\paragraph{Departures from the ceiling.}
+In the following partial derivatives hold the other coordinates
+among $A,b,T$ fixed. With $P_*=\mathcal P_{\rm in}$ define
+\begin{align*}
+ J_-&=(4+8A^2+4Ab-b^2)/24-P_*+T\partial_T P_*,\\
+ R_2&=-(2A+T)/3+2\partial_A P_*-4\partial_T P_*,\\
+ R_1&=-4P_*+4b\partial_bP_*+(4A^2+4+2AT)/3 .
+\end{align*}
+Collecting the $t^{-2},t^2,t$ terms in the projected equations
+gives
+\begin{align*}
+ R(t)-R(a)=(a-t)\bigg[
+ &-(a+t)R_2-R_1\\
+ &+\frac{(a+t)T}{a^2t^2}J_-\bigg].
+\end{align*}
+Since $A-1\le t\le a$, it remains to check $J_->0$,
+$-R_2>0$ and $-(a+A-1)R_2-R_1>0$.
+
+\paragraph{Five quadratic tests.}
+All five expressions are at most quadratic in $Z$.
+The first three in the following table are independent of
+$T$. For the last two it suffices by affinity to check $T=0,N$.
+The entries give strict lower bounds on the full closed boxes.
+\[
+ \begin{array}{c|c}
+ \text{Expression}&\text{Lower bound}\\ \hline
+ G_* & 0.13\\
+ (8+NZ)D_*+N^2G_* & 3.90\\
+ J_-&0.90\\
+ -R_2&1.90\\
+ -(a+A-1)R_2-R_1&0.17
+ \end{array}
+\]
+For reproducibility, divide $[5/3,3]$ into $1024$ equal
+intervals and use the enclosures of $B,B',\mathcal Q,\mathcal Q'$
+from Sec.~\ref{sec:values}. For a quadratic
+$c_0+c_1Z+c_2 Z^2$ set $u=c_1 Z_m/4$, $v=c_2 Z_m^2/4$.
+Its Bernstein coefficients on the two halves of $[0,Z_m]$,
+sharing the midpoint, are $c_0$ plus
+\[
+ 0,\quad u,\quad 2u+v,\quad 3u+2v,\quad 4u+4v .
+\]
+The script \texttt{sharp\_inner.py} checks the five coefficients
+by integer interval arithmetic.
+This proves $R(t)\ge R(a)>0$ throughout the inner region.
+
+\paragraph{Matching and sharpness.}
+Use $\mathcal P_{\delta_{\rm B}}^{\,0}$ for $A\le5/3$
+and $\mathcal P_{\rm in}$ for $A\ge5/3$. They coincide at
+the join for every $b,T$. Hence the composite level is
+continuous and locally Lipschitz. Its rate inequality holds
+almost everywhere, even for repeated crossings. On a set where
+$A=5/3$ the derivative of $A$ vanishes almost everywhere,
+and the two tangential derivatives agree. Equivalently, at a
+join the two formulas have the same value and each
+right derivative obeys the required lower bound. Every
+sufficiently short right secant therefore obeys that bound
+up to an arbitrarily small error, regardless of which side
+its endpoint occupies. This is the comparison used in Lean.
+Near the regular
+center $Q_p-\mathcal P_{\delta_{\rm B}}^{\,0}=2V/3+O(V^2)>0$
+by $T=O(V^4)$, $t=O(V^2)$ and $W=4+O(V^2)$.
+Integration using Eq.~\eqref{eq:quad-outer} and the inner
+inequality now gives strict positivity at the surface. The
+positive matching factor proves Eq.~\eqref{eq:quad-sharp}.
+
+Finally take regular uniform spheres tending to $C=4/9$.
+On fixed interior annuli their geometry, $b$ and $T$ converge
+to the uniform reference as above and in Ref.~\cite{PaperIII}.
+The estimates $T/t^2<10$ from Eq.~\eqref{eq:quad-bounded}
+and $b>B_0$ bound the source uniformly and give
+\[
+ L_Q=-b-h\eta-T/t^2\le-B_0 .
+\]
+Here $b=2A-4t+h\eta$ and $\eta\ge0$. Since $Q_p\to2/3$
+at each regular center, the negative rate bounds $Q_p$
+uniformly. Every subsequential limit on the annuli therefore
+solves Eq.~\eqref{eq:quad-core} on its entire past interval
+and is bounded. Uniqueness and continuity up to the moving
+surface give $\bar Q\to1+\delta_{\rm B}$, proving sharpness.

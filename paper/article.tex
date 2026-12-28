@@ -1,0 +1,293 @@
+\documentclass[aps,prd,twocolumn,floatfix,10pt,superscriptaddress,longbibliography,nofootinbib]{revtex4-2}
+\usepackage{amsmath,graphicx,booktabs,xcolor}
+\definecolor{ink}{HTML}{135771}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink]{hyperref}
+\hypersetup{pdfauthor={Jan Vorel},pdftitle={How close can a slowly rotating fluid star come to Kerr?}}
+\usepackage[open,openlevel=1]{bookmark}
+\urlstyle{same}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<->cmex10}{}
+\DeclareMathSizes{10}{10}{7}{7}
+\newtheorem{theorem}{Theorem}
+\setlength{\emergencystretch}{1.2em}
+\raggedbottom
+\begin{document}
+
+\title{How close can a slowly rotating fluid star come to Kerr?}
+\author{Jan Vorel}
+\email{jan.vorel@evolvion.com}
+\noaffiliation
+\date{27 December 2026}
+\begin{abstract}
+At equal mass and angular momentum, how nearly can the exterior
+quadrupole of a fluid star equal that of a Kerr black hole?
+For uniform slow rotation about a regular spherical perfect fluid,
+we obtain a sharp answer when the mean density inside each sphere
+does not increase outwards. The magnitude of the spin quadrupole
+exceeds the Kerr value by at least $2.1242\%$ at leading order.
+Uniform spheres approach the bound. Every sequence approaching
+it has the same limiting inertia and quadrupolar tides.
+If density inversions are unrestricted, the infimum of the
+excess lies between $0.6300\%$ and $0.6374\%$.
+With pressure bounded by the local energy density, the
+excess is greater than $5\%$ regardless of density ordering.
+The proof compares the rotational distortion and the electric
+tide at each radius. It uses exact polynomial sign tests and
+interval enclosures. In both density classes an analytic comparison gives sharp
+bounds on the moment of inertia and on every magnetic tidal
+multipole for static and irrotational fluid perturbations. Without density ordering,
+no sequence can simultaneously approach two distinct infima
+among the spin quadrupole, inertia and individual tidal responses.
+\end{abstract}
+\maketitle
+
+\section{What can be seen from outside?}\label{sec:start}
+
+Give a star and a black hole the same mass $M$ and the same
+small angular momentum $J$. Their leading frame dragging
+outside is identical, $\omega=2J/r^3$. To tell them apart
+using the stationary exterior alone one must go at least
+one order higher in the rotation. The first new mass
+multipole is the quadrupole $Q$. For Kerr it is $-J^2/M$.
+Can a fluid arrange itself so that this measurement also
+fails to distinguish the two bodies?
+
+Use $G=c_{\rm light}=1$ and define
+\begin{equation}
+ \bar Q=\lim_{\Omega\to0}\frac{-MQ}{J^2},\quad
+ \bar I=\lim_{\Omega\to0}\frac{J}{\Omega M^3},\quad
+ \Lambda_2=\frac{2k_2}{3C^5} .
+ \label{eq:defs}
+\end{equation}
+Here $M$ and $R$ refer to the spherical background, $C=M/R$,
+$\Omega$ is the uniform angular velocity seen from infinity, and $k_2$
+is the static electric Love number~\cite{DN}.
+The three dimensionless quantities are those of the
+$I$--Love--$Q$ relations~\cite{YY}. The number $\bar I$
+requires the angular velocity. The number $\Lambda_2$
+requires an applied field. Only $\bar Q$ in this list can be
+read from the stationary vacuum multipoles alone.
+
+Filter and Kleinw\"achter~\cite{FK} conjectured that every
+multipole of a rigidly rotating fluid body is at least as
+large in magnitude as its Kerr counterpart. Bradley and
+Fodor~\cite{BF} studied the quadrupole for several families
+of slowly rotating fluid balls. For uniform density they
+found a fractional excess of about $0.0212$ at infinite
+central pressure, in the setting of Ref.~\cite{CM}.
+The question here is whether any other radial distribution
+can give a smaller value. We address the quadrupole at
+order $\Omega^2$. The conjecture at finite spin and for
+higher rotational multipoles remains open.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{profiles.pdf}
+\caption{Two ways of approaching limiting responses.
+(a) The uniform sphere at $M/R=3/8$ (filled point) has
+$p(0)=\varepsilon$ and a quadrupole magnitude $27.7\%$ above
+Kerr. To its right $p(0)>\varepsilon$. The open circle marks
+the limit at $M/R=4/9$. The vertical scale is logarithmic.
+(b) Without density ordering the inertia and the two magnetic
+quadrupoles are minimized by different limiting profiles.
+Each curve runs from the inner edge of the matter (open
+circle) to the radius enclosing all the mass. Measuring radii
+in units of $M$ prevents a dilute atmosphere from rescaling
+the curves.}
+\label{fig:profiles}
+\end{figure*}
+
+\subsection{Which stars are being compared?}\label{sec:classes}
+
+Let $\mathcal F$ consist of regular, spherical, static
+perfect-fluid backgrounds in four-dimensional general
+relativity. The central pressure and energy density are finite
+and positive. The energy density $\varepsilon$ is nonnegative,
+and $p>0$ up to its first zero at finite areal radius $R$.
+There is no horizon. The lapse is positive and normalized to
+one at infinity. We allow piecewise smooth phases with finitely
+many finite density steps, including at the boundary with
+Schwarzschild vacuum. Pressure and the metric match in
+equilibrium without a surface stress tensor.
+
+We use the regular, uniformly rotating slow-rotation equations
+through second order with a vacuum exterior and no imposed
+quadrupole~\cite{Hartle,HT,RV}. At an interface the two phases
+meet on a common displaced isobar. The electric perturbation
+uses the equilibrium response~\cite{AV,Takatsy}. Magnetic
+perturbations will be specified separately.
+All extrema refer to solutions of these perturbation equations
+on the stated backgrounds. The slow-rotation limit is taken
+for each star before any sequence of stars is considered.
+
+In the subclass $\mathcal B$ the mean density
+$\bar\varepsilon=3m/(4\pi r^3)$ is nonincreasing outwards.
+This is equivalent on each phase to
+$\varepsilon\le\bar\varepsilon$.
+A local increase is possible provided the density stays below
+the running mean. Neither class requires a causal sound speed,
+the dominant energy condition or radial stability. In
+particular, uniform density at diverging central pressure
+is a mathematical limit of the comparison.
+
+\subsection{Results}
+
+\begin{theorem}[Spin quadrupole]\label{thm:spin}
+Let $q_{\rm B}$ and $q_{\rm F}$ be the infima of $\bar Q$
+in the respective classes. Then
+\begin{align}
+ \bar Q&>q_{\rm B}=1.021242052548\ldots
+             &&(\mathcal B),\nonumber\\
+ \bar Q&>1.0063,\quad
+ q_{\rm F}\le 1.006373410392
+             &&(\mathcal F).
+ \label{eq:q-headline}
+\end{align}
+If $p\le\varepsilon$ throughout the star, then
+$\bar Q>1.05$ even without density ordering.
+The exact $q_{\rm B}$ is the uniform-sphere limit at
+$C=4/9$. In all of $\mathcal F$,
+\begin{equation}
+ \bar Q-1>\frac{\Lambda_2}{\bar I^2}+\frac{9}{2000}.
+ \label{eq:q-joint}
+\end{equation}
+\end{theorem}
+
+The class distinction matters. A strict inequality $\bar Q>1$ for each
+individual star would still allow a sequence with $\bar Q\to1$.
+Equation~\eqref{eq:q-headline} excludes such a sequence in
+both classes. The upper estimate for $q_{\rm F}$ is supplied
+by a fluid construction. The two sides leave less than
+$0.000074$ in $\bar Q$ unresolved.
+
+\begin{theorem}[Axial responses]\label{thm:main}
+Fix the inertia $\gamma=\bar I$ or a magnetic response
+$\gamma=\sigma S_{\ell,\sigma}$ with $\ell\ge2$ and
+$\sigma=\pm1$. In each class every regular star strictly
+exceeds a sharp positive lower bound $\gamma_*$. The signed magnetic coefficients
+$S_{\ell,\sigma}$ are defined in Sec.~\ref{sec:response}.
+In $\mathcal B$ a single uniform-density sequence approaches
+all the bounds. In $\mathcal F$ the minimizing profiles
+are given by Eqs.~\eqref{eq:free-arc} and~\eqref{eq:free-radii}.
+In particular,
+\begin{align}
+ \inf_{\mathcal B}\bar I&=4.045783599652\ldots,\nonumber\\
+ \inf_{\mathcal F}\bar I&=4.011902001004\ldots .
+ \label{eq:i-headline}
+\end{align}
+The sharp lower bounds at fixed $C$ and the sharp upper
+inertia bound in $\mathcal F$ are given in
+Secs.~\ref{sec:fixed-compactness} and~\ref{sec:upper-inertia}.
+\end{theorem}
+
+\begin{table}[t]
+\caption{Infima. Entries with dots are truncated. Brackets
+enclose an infimum whose exact value is unknown. The electric
+row is from Ref.~\cite{PaperIII}. The sign in the last row
+turns the irrotational response into its magnitude.}
+\label{tab:result}
+\begin{ruledtabular}
+\begin{tabular}{lcc}
+Response & $\mathcal B$ & $\mathcal F$\\ \hline
+$\bar Q-1$ & $0.02124205\ldots$ & $[0.006300,0.006374]$\\
+$\bar I-4$ & $0.04578359\ldots$ & $0.01190200\ldots$\\
+$\Lambda_2$ & $0.06574970\ldots$ & $0.01813153\ldots$\\
+$\Lambda_2/\bar I^2$ & $0.00401687\ldots$ & $[0.001120,0.001127]$\\
+$S_{2,+}$ & $0.07379471\ldots$ & $0.01704868\ldots$\\
+$-S_{2,-}$ & $0.53774667\ldots$ & $0.37665056\ldots$
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+Sabbadini and Hartle~\cite{SH} studied inertia extrema
+variationally. Hartle~\cite{Hartle78}, Sec.~5.3.2 and Fig.~8,
+identifies the limiting uniform sphere as the lower endpoint
+at fixed mass and radius for outwardly nonincreasing local
+density. Here a direct global comparison works under the
+weaker condition on mean density and also determines what
+replaces that sphere when density is unordered.
+The Kerr reference $(\bar I,\Lambda_2,\bar Q)=(4,0,1)$
+uses the horizon angular velocity~\cite{YY}.
+
+\begin{theorem}[Near equality]\label{thm:rigidity}
+For each axial response, approach to the lower bound in
+Theorem~\ref{thm:main} determines the limiting enclosed mass
+fraction as a function of $r/M$, with uniform convergence.
+In $\mathcal F$ no sequence approaches two infima among
+$\bar Q$, $\bar I$, the magnetic magnitudes and the
+electric tidal multipoles of Ref.~\cite{PaperIII}. Nor can it
+approach one of them while attaining the compactness limit.
+In $\mathcal B$, approach to $q_{\rm B}$ forces convergence
+to the limiting uniform mass profile and to its inertia and
+all three quadrupolar tidal responses.
+\end{theorem}
+
+\paragraph*{The $I$--Love--$Q$ endpoint.}
+For every sequence in $\mathcal B$ with $\bar Q\to q_{\rm B}$,
+\[
+ (\bar I,\Lambda_2,\bar Q)\to
+ (4.04578\ldots,0.0657497\ldots,1.02124\ldots).
+\]
+This limit gives no one-percent error bound for ordinary
+stars. A dilute atmosphere can still
+change $R/M$ and make the tides of order $\ell\ge3$
+diverge (Sec.~\ref{sec:rigid-q}). In $\mathcal F$ the
+individual infima separate even though the exact
+$q_{\rm F}$ is unknown (Fig.~\ref{fig:profiles}b).
+
+\subsection{How the comparison works}
+
+A sphere within the fluid carries two kinds of information.
+Its mass and pressure determine the local geometry. A
+logarithmic derivative records how the regular perturbation
+has reached that sphere. In suitable variables the local
+energy density cancels out of the equations for both.
+There remains one radial input, a scaled gravitational
+acceleration. Changing it moves the geometry and the
+perturbation together. On the optimal curve the leading
+change cancels. The remaining cost is a positive square.
+
+Rotation at second order introduces a difficulty. The
+rotating fluid produces its own quadrupole field, and a
+homogeneous tidal solution can be added to the interior
+solution. We first remove that freedom. We then compare the
+result with the field that would give a prescribed quadrupole
+in vacuum. To prove the sharp bound, we also need to know
+how much the tide must change when the inertia departs
+from its uniform-density value. This is the role of
+Eq.~\eqref{eq:ratio-coupling}.
+
+The geometric variables $A,t$ retain their meanings.
+We define $s,X,Z$ locally. The symbol $H$ denotes an axial
+field in Sec.~\ref{sec:response} and the vacuum value $A-V$
+of $h$ in Secs.~\ref{sec:ratio-join} and~\ref{sec:quad}.
+
+The geometry and the electric comparison come from
+earlier work~\cite{PaperI,PaperIII}. The forced projection starts
+from Ref.~\cite{PaperII}, which gives
+$(\bar Q-1)\bar I^2>\Lambda_2$ for nonincreasing mean density.
+The new comparisons determine a uniform excess and its
+optimal value in $\mathcal B$. The axial comparison and the
+sharp ratio in $\mathcal B$ are analytic. The spin bounds
+use finite polynomial sign checks. Appendix~\ref{sec:values}
+specifies the enclosures, the separate numerical checks
+and the scope of the partial Lean~4 formalization.
+
+\input{response}
+\input{comparison}
+\input{ratio}
+\input{quad}
+\input{sharp_outer}
+\input{sharp_inner}
+\input{near_f}
+\input{energy}
+\input{trial}
+\input{rigidity}
+\input{q_selection}
+\input{variation}
+\input{rigidity_quad}
+\input{discussion}
+\appendix
+\input{values}
+\raggedright
+\bibliography{refs}
+\end{document}
