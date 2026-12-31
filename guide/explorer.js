@@ -155,3 +155,15 @@
   window.addEventListener('load',()=>requestAnimationFrame(reveal));
   search(); reveal();
 })();
+
+/* Evolvion guide interface */
+;(() => {
+  if (typeof document === 'undefined' || !document.currentScript || document.getElementById('evg-assets')) return
+  const css = document.createElement('link'), js = document.createElement('script')
+  css.id = 'evg-assets'
+  css.rel = 'stylesheet'
+  css.href = 'guide/evolvion.css?v=b628a79930ad'
+  js.src = 'guide/evolvion.js?v=b628a79930ad'
+  document.head.append(css, js)
+})()
+/* End Evolvion guide interface */
